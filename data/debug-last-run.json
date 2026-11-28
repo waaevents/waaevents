@@ -1,19 +1,19 @@
 {
-  "ranAt": "2026-11-27T21:44:52.477Z",
+  "ranAt": "2026-11-28T20:40:25.346Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
       "url": "https://visitwoodinville.org/events/list/?ical=1&shortcode=f0b1cb7d",
-      "ok": true,
-      "rawCount": 0,
-      "addedCount": 0
+      "ok": false,
+      "error": "fetch failed",
+      "stack": "TypeError: fetch failed |     at node:internal/deps/undici/undici:14976:13 |     at async fetchFeedOnce (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:256:15) |     at async fetchFeed (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:243:14)"
     },
     {
       "feed": "Woodinville Chamber (Community Events)",
       "url": "https://woodinvillechamber.org/cal-events/category/community-events/list/?ical=1",
-      "ok": true,
-      "rawCount": 0,
-      "addedCount": 0
+      "ok": false,
+      "error": "fetch failed",
+      "stack": "TypeError: fetch failed |     at node:internal/deps/undici/undici:14976:13 |     at async fetchFeedOnce (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:256:15) |     at async fetchFeed (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:243:14)"
     },
     {
       "feed": "425 Cellars",
@@ -43,7 +43,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 46,
+      "count": 47,
       "eventPage": "https://www.alexandrianicolecellars.com/"
     },
     {
@@ -129,7 +129,7 @@
     {
       "winery": "Cave B Estate Winery",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "Cedergreen Cellars",
@@ -164,7 +164,7 @@
     {
       "winery": "Darby Winery",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "DeLille Cellars",
@@ -178,8 +178,8 @@
     },
     {
       "winery": "DiStefano Winery",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Dossier Wine Collective",
@@ -216,8 +216,8 @@
     },
     {
       "winery": "Fidélitas",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Fireside Lounge",
@@ -227,7 +227,7 @@
     {
       "winery": "Five Star Cellars Winery",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "Flatstick Pub Woodinville",
@@ -267,7 +267,7 @@
     {
       "winery": "Gorman Winery",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "Grosgrain Vineyards",
@@ -309,15 +309,15 @@
     },
     {
       "winery": "L'Ecole No. 41",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "LaShellé Wines",
       "status": "ok",
       "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 13,
+      "count": 14,
       "eventPage": "https://www.lashellewines.com/calendar"
     },
     {
@@ -372,8 +372,8 @@
     },
     {
       "winery": "Michael Florentino Cellars",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Novelty Hill - Januik Winery",
@@ -383,12 +383,12 @@
     {
       "winery": "Obelisco Estate (Apple Farm Village)",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "Obelisco Estate (Warehouse District)",
       "status": "no-events-found",
-      "platform": "other"
+      "platform": "wordpress"
     },
     {
       "winery": "Page Cellars",
@@ -400,7 +400,7 @@
       "status": "ok",
       "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 5,
+      "count": 3,
       "eventPage": "https://www.pattersoncellars.com/events"
     },
     {
@@ -410,8 +410,8 @@
     },
     {
       "winery": "Pomum Cellars",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "HTTP 520"
     },
     {
       "winery": "Pondera Winery",
@@ -428,7 +428,7 @@
       "status": "ok",
       "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 15,
+      "count": 13,
       "eventPage": "https://www.prohibitioncellars.com/events-1"
     },
     {
@@ -438,8 +438,8 @@
     },
     {
       "winery": "Savage Grace Wines",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "HTTP 520"
     },
     {
       "winery": "SheChill Bakery",
@@ -448,8 +448,8 @@
     },
     {
       "winery": "Sigillo Cellars",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Simpatico Cellars",
@@ -468,8 +468,8 @@
     },
     {
       "winery": "Sparkman Cellars",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "HTTP 520"
     },
     {
       "winery": "Stevens Winery",
@@ -491,7 +491,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 13,
+      "count": 11,
       "eventPage": "https://www.synnecellars.com/our-tasting-room"
     },
     {
@@ -534,16 +534,16 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 14,
+      "count": 16,
       "eventPage": "https://tsillancellars.com/"
     },
     {
       "winery": "Two Vintners",
       "status": "ok",
-      "strategy": "jsonld",
+      "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 1,
-      "eventPage": "https://www.twovintners.com/all-events-/jonpetty-and-heartfakers"
+      "count": 3,
+      "eventPage": "https://www.twovintners.com/all-events-?tag=TWO+FUNK+FRIDAY"
     },
     {
       "winery": "Vaunt Modern Gallery",
@@ -555,7 +555,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 11,
+      "count": 10,
       "eventPage": "https://www.myvillagewines.com/"
     },
     {
@@ -573,7 +573,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 3,
+      "count": 2,
       "eventPage": "https://warr-kingwines.com/"
     },
     {
@@ -599,7 +599,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 4,
+      "count": 3,
       "eventPage": "https://witcellars.com/"
     },
     {
