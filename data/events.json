@@ -1,232 +1,8 @@
 {
-  "updatedAt": "2026-11-27T21:44:52.884Z",
+  "updatedAt": "2026-11-28T20:40:25.713Z",
   "windowDays": 90,
-  "count": 739,
+  "count": 724,
   "events": [
-    {
-      "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-11-27T22:00:00.000Z",
-      "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
-      "category": "food-drink",
-      "start": "2026-11-27T22:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-11-27t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
-      "title": "Happy Hour at The Restaurant at DeLille",
-      "category": "food-drink",
-      "start": "2026-11-27T22:30:00.000Z",
-      "end": "2026-11-28T01:00:00.000Z",
-      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
-      "url": "https://delillecellars.com/restaurant/",
-      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-28T00:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-28T00:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Friday Live Music at Bayernmoor Cellars-2026-11-28T00:00:00.000Z",
-      "title": "Friday Live Music at Bayernmoor Cellars",
-      "category": "music",
-      "start": "2026-11-28T00:00:00.000Z",
-      "location": "Bayernmoor Cellars Tasting Room at Woodin Creek, Woodinville, WA",
-      "url": "https://bayernmoor.com/tasting-room/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "winery-Synne Cellars-Synne Sessions: Brian Lally | After-Thanksgiving Special-2026-11-28T01:00:00.000Z",
-      "title": "Synne Sessions: Brian Lally | After-Thanksgiving Special",
-      "category": "music",
-      "start": "2026-11-28T01:00:00.000Z",
-      "location": "Synne Cellars Tasting Room at Hollywood Schoolhouse, 14810 NE 145th Street, Suite B, Woodinville",
-      "url": "https://www.synnecellars.com/event/synne-sessions-brian-lally-after-thanksgiving-special/",
-      "description": "Take a break from the Thanksgiving festivities and unwind with an evening of beautiful live acoustic guitar at Synne Cellars! We’re excited to welcome Brian Lally , an accomplished guitarist, singer, songwriter, and composer whose expressive playing blends classical influences, i",
-      "source": "Synne Cellars"
-    },
-    {
-      "id": "manual-Friday Night Music at Chateau Ste. Michelle-2026-11-28T01:00:00.000Z",
-      "title": "Friday Night Music at Chateau Ste. Michelle",
-      "category": "music",
-      "start": "2026-11-28T01:00:00.000Z",
-      "location": "Chateau Ste. Michelle Tasting Room, 14111 NE 145th St, Woodinville, WA 98072",
-      "url": "https://www.ste-michelle.com/visit-us/experiences",
-      "description": "Live music from local Seattle-area musicians, 5-7pm, in the tasting room. Held select Friday and Saturday nights; check ste-michelle.com for the artist. Wine by the glass and Chateau Kitchen food available. All ages.",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Jarrett Renshaw at Studio 1886-2026-11-28T01:00:00.000Z",
-      "title": "Jarrett Renshaw at Studio 1886",
-      "category": "music",
-      "start": "2026-11-28T01:00:00.000Z",
-      "location": "Studio 1886, 15500 Woodinville-Redmond Rd NE #C600, Woodinville, WA 98072",
-      "url": "https://jarrettrenshawmusic.com/home#upcoming-shows",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-The Summit: 16-Course Chef's Counter Dinner-2026-11-28T01:30:00.000Z",
-      "title": "The Summit: 16-Course Chef's Counter Dinner",
-      "category": "food-drink",
-      "start": "2026-11-28T01:30:00.000Z",
-      "location": "Bin 47 Chef's Counter at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "winery-Two Vintners-Jon Petty & The Heartfakers (Woodinville) — Two Vintners: Washington Winery | Wineries Near Seattle-2026-11-28T02:00:00.000Z",
-      "title": "Jon Petty & The Heartfakers (Woodinville) — Two Vintners: Washington Winery | Wineries Near Seattle",
-      "category": "community",
-      "start": "2026-11-28T02:00:00.000Z",
-      "location": "Two Vintners, 18576 142nd Avenue Northeast Woodinville, WA, 98072 United States",
-      "url": "",
-      "description": "",
-      "source": "Two Vintners"
-    },
-    {
-      "id": "manual-Big Daisy Energy at Freebush Cellars-2026-11-28T02:00:00.000Z",
-      "title": "Big Daisy Energy at Freebush Cellars",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.000Z",
-      "location": "Freebush Cellars, 19495 144th Ave NE Ste B235, Woodinville, WA 98072",
-      "url": "https://www.exploretock.com/freebushcellars/event/617087/big-daisy-energy",
-      "description": "Live trio, 6-9pm.",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Live Music at The Shed-2026-11-28T02:00:00.000Z",
-      "title": "Live Music at The Shed",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.000Z",
-      "location": "The Shed at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-28T02:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-28T02:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Friday Live Music at Two Vintners-2026-11-28T02:00:00.000Z",
-      "title": "Friday Live Music at Two Vintners",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.000Z",
-      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
-      "url": "https://www.twovintners.com/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-11-28t02-00-00-000z-live-music-at-gorman-winery-hollywood-hill-",
-      "title": "Live Music at Gorman Winery (Hollywood Hill)",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.000Z",
-      "end": "2026-11-28T04:00:00.000Z",
-      "location": "Gorman Winery, 14505 148th Ave NE, Woodinville, WA 98072",
-      "url": "https://www.gormanwinery.com/",
-      "description": "Live music Friday and Saturday evenings at the Hollywood Hill tasting room (The Station).",
-      "source": "Recurring"
-    },
-    {
-      "id": "rec-2026-11-28t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
-      "title": "Live Music at Fireside Lounge (Willows Lodge)",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.000Z",
-      "end": "2026-11-28T04:30:00.000Z",
-      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
-      "url": "https://www.willowslodge.com/events/",
-      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
-      "source": "Recurring"
-    },
-    {
-      "id": "winery-Prohibition Cellars-Joel Gibson Jr. (duo)-2026-11-28T02:00:00.078Z",
-      "title": "Joel Gibson Jr. (duo)",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.078Z",
-      "location": "Prohibition Cellars, 19501 144th Ave NE F-900, Woodinville, WA 98072",
-      "url": "https://www.prohibitioncellars.com/events-1/joel-gibson-jr-bespj-3fdsf-xx9l3",
-      "description": "Coveted and distinctive Country & Rock Singer-Songwriter, Joel Gibson Jr. is the premier independent Country & Rock artist of the PNW! His Kitsap County roots mixed with his Summers spent in North Carolina as a youth provide the foundation for an eclectic blend of Country, Rock &",
-      "source": "Prohibition Cellars"
-    },
-    {
-      "id": "winery-Patterson Cellars-Live Music at Hollywood Hill: Larry Murante-2026-11-28T02:00:00.968Z",
-      "title": "Live Music at Hollywood Hill: Larry Murante",
-      "category": "music",
-      "start": "2026-11-28T02:00:00.968Z",
-      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA, 98072",
-      "url": "https://www.pattersoncellars.com/events/2026/11/27/live-music-at-hollywood-hill-larry-murante",
-      "description": "",
-      "source": "Patterson Cellars"
-    },
-    {
-      "id": "winery-Village Wines-Pajama Bingo Party with Kelvin-2026-11-28T03:00:00.000Z",
-      "title": "Pajama Bingo Party with Kelvin",
-      "category": "food-drink",
-      "start": "2026-11-28T03:00:00.000Z",
-      "location": "Village Wines, 14450 Redmond - Woodinville Road Northeast, Woodinville",
-      "url": "https://www.myvillagewines.com/event/pajama-bingo-party-with-kelvin-2/",
-      "description": "Join us for a night of BINGO & PAJAMA FUN at Village Wines with Kelvin ! Win prizes on every round , sip wine, and enjoy delicious bites. Grab your friends, see you soon Bingo is free to play , with a simple $5 Reservation Deposit to hold your seat and keep the night running smoo",
-      "source": "Village Wines"
-    },
-    {
-      "id": "winery-Warr-King Wines-Cozy Comedy – A Funny Finish-2026-11-28T03:00:00.000Z",
-      "title": "Cozy Comedy – A Funny Finish",
-      "category": "comedy",
-      "start": "2026-11-28T03:00:00.000Z",
-      "location": "Entertainment, 19495 144th Ave. NE #B205, Woodinville",
-      "url": "https://warr-kingwines.com/event/1278/",
-      "description": "Warr-King Wines and Cozy Comedy present our November 2026 “A Funny Finish” comedy night, featuring three different comedians . . . . so get your tickets now. The last Friday of each month we feature some of the best comedians within our event space at the back of our tasting room",
-      "source": "Warr-King Wines"
-    },
-    {
-      "id": "manual-Nicholas Russell at Obelisco-2026-11-28T03:00:00.000Z",
-      "title": "Nicholas Russell at Obelisco",
-      "category": "music",
-      "start": "2026-11-28T03:00:00.000Z",
-      "location": "Obelisco Estate, Apple Farm Village Tasting Room, 14525 148th Ave NE, Suite 121, Woodinville, WA 98072",
-      "url": "https://www.cellarpass.com/business/obelisco-estate-winery?eventId=30638&date=11%2f27%2f2026&book=true",
-      "description": "Live music, 7-9pm, at the Apple Farm Village tasting room. 21+.",
-      "source": "Manually added",
-      "end": "2026-11-28T05:00:00.000Z"
-    },
-    {
-      "id": "winery-Wit Cellars-Holiday Sip & Shop – Woodinville Warehouse Wineries-2026-11-28T20:00:00.000Z",
-      "title": "Holiday Sip & Shop – Woodinville Warehouse Wineries",
-      "category": "food-drink",
-      "start": "2026-11-28T20:00:00.000Z",
-      "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville",
-      "url": "https://witcellars.com/event/holiday-sip-shop-woodinville-warehouse-wineries/2026-11-28/",
-      "description": "Sip, shop, and celebrate the holiday season in Woodinville! Join us November 28–29 for the Woodinville Warehouse Wineries Holiday Sip & Shop , a festive weekend featuring 20+ wineries and 50+ local vendors! Discover unique holiday gifts, enjoy wine specials and tasty treats, and",
-      "source": "Wit Cellars"
-    },
-    {
-      "id": "winery-Patterson Cellars-Woodinville Warehouse Wineries: Holiday Sip & Shop-2026-11-28T20:00:00.873Z",
-      "title": "Woodinville Warehouse Wineries: Holiday Sip & Shop",
-      "category": "community",
-      "start": "2026-11-28T20:00:00.873Z",
-      "location": "Patterson Cellars, 19495 144th Avenue Northeast, Woodinville, WA, 98072",
-      "url": "https://www.pattersoncellars.com/events/2026/11/28/woodinville-warehouse-wineries-holiday-sip-amp-shop",
-      "description": "Join us Saturday, November 28 & Sunday, November 29, from 12–6 p.m. for a festive holiday market featuring 20+ participating wineries and 50+ local vendors! (Individual winery hours may vary based on regular business hours.) Wander through the wineries, discover unique finds, and",
-      "source": "Patterson Cellars"
-    },
     {
       "id": "manual-Wine Blending Experience at The SOMM-2026-11-28T21:00:00.000Z",
       "title": "Wine Blending Experience at The SOMM",
@@ -1210,16 +986,6 @@
       "source": "Manually added"
     },
     {
-      "id": "manual-Friday Live Music at Two Vintners-2026-12-05T02:00:00.000Z",
-      "title": "Friday Live Music at Two Vintners",
-      "category": "music",
-      "start": "2026-12-05T02:00:00.000Z",
-      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
-      "url": "https://www.twovintners.com/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
       "id": "manual-Members Holiday Party at From The Sky Down-2026-12-05T02:00:00.000Z",
       "title": "Members Holiday Party at From The Sky Down",
       "category": "community",
@@ -1281,6 +1047,16 @@
       "url": "https://www.prohibitioncellars.com/events-1/the-industrials-zjsmd-9g4w9-gz34k-g74zg",
       "description": "Laurel Canyon Legacy celebrates the explosion of popular music that came out of LA’s Laurel Canyon in the mid-60s as folk music blended with rock and went electric. Come let us take you on a musical journey through the 60’s and 70’s as we perform your favorite songs by groups lik",
       "source": "Prohibition Cellars"
+    },
+    {
+      "id": "winery-Two Vintners-Under The Puddle (Woodinville)-2026-12-05T02:00:00.394Z",
+      "title": "Under The Puddle (Woodinville)",
+      "category": "music",
+      "start": "2026-12-05T02:00:00.394Z",
+      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
+      "url": "https://www.twovintners.com/all-events-/under-the-puddle-live-music-woodinville",
+      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
+      "source": "Two Vintners"
     },
     {
       "id": "rec-2026-12-05t02-30-00-000z-first-friday-live-music-at-fid-litas",
@@ -2372,16 +2148,6 @@
       "source": "Manually added"
     },
     {
-      "id": "manual-Friday Live Music at Two Vintners-2026-12-12T02:00:00.000Z",
-      "title": "Friday Live Music at Two Vintners",
-      "category": "music",
-      "start": "2026-12-12T02:00:00.000Z",
-      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
-      "url": "https://www.twovintners.com/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
       "id": "rec-2026-12-12t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
       "title": "Live Music at Patterson Cellars (Hollywood Hill)",
       "category": "music",
@@ -2413,6 +2179,16 @@
       "url": "https://www.willowslodge.com/events/",
       "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Two Vintners-Slimtones (Woodinville)-2026-12-12T02:00:00.394Z",
+      "title": "Slimtones (Woodinville)",
+      "category": "music",
+      "start": "2026-12-12T02:00:00.394Z",
+      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
+      "url": "https://www.twovintners.com/all-events-/slimtones-live-music-woodinville",
+      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
+      "source": "Two Vintners"
     },
     {
       "id": "manual-Comedy Night at Love That Red Winery-2026-12-12T03:00:00.000Z",
@@ -3415,16 +3191,6 @@
       "source": "Manually added"
     },
     {
-      "id": "manual-Friday Live Music at Two Vintners-2026-12-19T02:00:00.000Z",
-      "title": "Friday Live Music at Two Vintners",
-      "category": "music",
-      "start": "2026-12-19T02:00:00.000Z",
-      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
-      "url": "https://www.twovintners.com/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
       "id": "rec-2026-12-19t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
       "title": "Live Music at Patterson Cellars (Hollywood Hill)",
       "category": "music",
@@ -3456,6 +3222,16 @@
       "url": "https://www.willowslodge.com/events/",
       "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Two Vintners-Marilyn & the G-Strings (Woodinville)-2026-12-19T02:00:00.394Z",
+      "title": "Marilyn & the G-Strings (Woodinville)",
+      "category": "music",
+      "start": "2026-12-19T02:00:00.394Z",
+      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
+      "url": "https://www.twovintners.com/all-events-/marilyn-and-the-gstrings-live-music-woodinville",
+      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
+      "source": "Two Vintners"
     },
     {
       "id": "winery-Prohibition Cellars-Three Trick Pony-2026-12-19T02:00:00.879Z",
@@ -5783,16 +5559,6 @@
       "source": "Recurring"
     },
     {
-      "id": "winery-Synne Cellars-Synne Sessions: Brian Lally | Live Acoustic Music-2027-01-16T01:00:00.000Z",
-      "title": "Synne Sessions: Brian Lally | Live Acoustic Music",
-      "category": "music",
-      "start": "2027-01-16T01:00:00.000Z",
-      "location": "Synne Cellars Tasting Room at Hollywood Schoolhouse, 14810 NE 145th Street, Suite B, Woodinville",
-      "url": "https://www.synnecellars.com/event/synne-sessions-brian-lally-live-acoustic-music/",
-      "description": "Start your weekend with an evening of beautiful live acoustic music at Synne Cellars! We’re delighted to welcome back Brian Lally , an accomplished guitarist, singer, songwriter, and composer whose expressive playing blends classical influences, improvisation, and soulful musical",
-      "source": "Synne Cellars"
-    },
-    {
       "id": "rec-2027-01-16t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
       "title": "Live Music at Patterson Cellars (Hollywood Hill)",
       "category": "music",
@@ -7318,6 +7084,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Alexandria Nicole Cellars-“No Fee” Bingo Nights at Woodin Creek-2027-02-17T01:00:00.000Z",
+      "title": "“No Fee” Bingo Nights at Woodin Creek",
+      "category": "community",
+      "start": "2027-02-17T01:00:00.000Z",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2027-02-16/",
+      "description": "@ Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or n",
+      "source": "Alexandria Nicole Cellars"
+    },
+    {
       "id": "rec-2027-02-17t02-00-00-000z-live-music-at-bin-47-the-somm-",
       "title": "Live Music at Bin 47 (The SOMM)",
       "category": "music",
@@ -7676,6 +7452,82 @@
       "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
       "url": "https://www.willowslodge.com/events/",
       "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
+      "source": "Recurring"
+    },
+    {
+      "id": "winery-LaShellé Wines-Music Night With Jeannie Rak-2027-02-26T02:00:00.326Z",
+      "title": "Music Night With Jeannie Rak",
+      "category": "music",
+      "start": "2027-02-26T02:00:00.326Z",
+      "location": "LaShellé Wines, 19501 144th Avenue NE C900, Woodinville, Washington, 98072",
+      "url": "https://www.lashellewines.com/calendar/xt34etp1bh9exbsfb8d0v33oguzkj3-slzh4-6zj8s",
+      "description": "Jeannie Rak is a full-time gigging musician who started out as a busker in Pike Place Market. With thousands of performance hours under her belt, her vocals are pitch-perfect, she has a huge range, and performs in an engaging and dynamic manner that draws in any crowd, be it a st",
+      "source": "LaShellé Wines"
+    },
+    {
+      "id": "rec-2027-02-26t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
+      "title": "Happy Hour at The Restaurant at DeLille",
+      "category": "food-drink",
+      "start": "2027-02-26T22:30:00.000Z",
+      "end": "2027-02-27T01:00:00.000Z",
+      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
+      "url": "https://delillecellars.com/restaurant/",
+      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-27t02-00-00-000z-live-music-at-prohibition-cellars",
+      "title": "Live Music at Prohibition Cellars",
+      "category": "music",
+      "start": "2027-02-27T02:00:00.000Z",
+      "end": "2027-02-27T05:00:00.000Z",
+      "location": "Prohibition Cellars, 19501 144th Ave NE, Suite F-900, Woodinville, WA 98072",
+      "url": "https://www.prohibitioncellars.com/events-1",
+      "description": "Live music most Friday nights, usually 6-9pm. Reservations recommended.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-27t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
+      "title": "Live Music at Patterson Cellars (Hollywood Hill)",
+      "category": "music",
+      "start": "2027-02-27T02:00:00.000Z",
+      "end": "2027-02-27T04:00:00.000Z",
+      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA 98072",
+      "url": "https://www.pattersoncellars.com/hollywood-hill-wine-tasting-room",
+      "description": "Live music Friday and Saturday nights, 6-8pm, at the Hollywood Hill tasting room.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-27t02-00-00-000z-live-music-at-gorman-winery-hollywood-hill-",
+      "title": "Live Music at Gorman Winery (Hollywood Hill)",
+      "category": "music",
+      "start": "2027-02-27T02:00:00.000Z",
+      "end": "2027-02-27T04:00:00.000Z",
+      "location": "Gorman Winery, 14505 148th Ave NE, Woodinville, WA 98072",
+      "url": "https://www.gormanwinery.com/",
+      "description": "Live music Friday and Saturday evenings at the Hollywood Hill tasting room (The Station).",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-27t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
+      "title": "Live Music at Fireside Lounge (Willows Lodge)",
+      "category": "music",
+      "start": "2027-02-27T02:00:00.000Z",
+      "end": "2027-02-27T04:30:00.000Z",
+      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
+      "url": "https://www.willowslodge.com/events/",
+      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-27t03-00-00-000z-live-music-at-obelisco",
+      "title": "Live Music at Obelisco",
+      "category": "music",
+      "start": "2027-02-27T03:00:00.000Z",
+      "end": "2027-02-27T05:00:00.000Z",
+      "location": "Obelisco Estate, Apple Farm Village Tasting Room, 14525 148th Ave NE, Suite 121, Woodinville, WA 98072",
+      "url": "https://obelisco.com/events-dinners/",
+      "description": "Live music every Friday and Saturday evening, 7-9pm, at the Apple Farm Village tasting room. 21+. Reservations recommended on weekends.",
       "source": "Recurring"
     },
     {
