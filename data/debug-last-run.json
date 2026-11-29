@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-28T20:40:25.346Z",
+  "ranAt": "2026-11-29T01:48:55.665Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
@@ -83,8 +83,11 @@
     },
     {
       "winery": "Bayernmoor Cellars",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "ok",
+      "strategy": "jsonld",
+      "platform": "wordpress",
+      "count": 1,
+      "eventPage": "https://bayernmoor.com/events"
     },
     {
       "winery": "Beaumont Cellars",
@@ -163,8 +166,8 @@
     },
     {
       "winery": "Darby Winery",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "DeLille Cellars",
@@ -211,8 +214,11 @@
     },
     {
       "winery": "Evergreen Family Wines",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "ok",
+      "strategy": "jsonld",
+      "platform": "wordpress",
+      "count": 3,
+      "eventPage": "https://evergreenfamilywines.com/events"
     },
     {
       "winery": "Fidélitas",
@@ -382,8 +388,8 @@
     },
     {
       "winery": "Obelisco Estate (Apple Farm Village)",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Obelisco Estate (Warehouse District)",
@@ -531,11 +537,8 @@
     },
     {
       "winery": "Tsillan Cellars",
-      "status": "ok",
-      "strategy": "tribe",
-      "platform": "wordpress",
-      "count": 16,
-      "eventPage": "https://tsillancellars.com/"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Two Vintners",
