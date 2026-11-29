@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-29T01:48:55.665Z",
+  "ranAt": "2026-11-29T21:02:45.895Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
@@ -43,7 +43,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 47,
+      "count": 46,
       "eventPage": "https://www.alexandrianicolecellars.com/"
     },
     {
@@ -166,8 +166,8 @@
     },
     {
       "winery": "Darby Winery",
-      "status": "site-unreachable",
-      "error": "fetch failed"
+      "status": "no-events-found",
+      "platform": "wordpress"
     },
     {
       "winery": "DeLille Cellars",
@@ -214,11 +214,8 @@
     },
     {
       "winery": "Evergreen Family Wines",
-      "status": "ok",
-      "strategy": "jsonld",
-      "platform": "wordpress",
-      "count": 3,
-      "eventPage": "https://evergreenfamilywines.com/events"
+      "status": "no-events-found",
+      "platform": "wordpress"
     },
     {
       "winery": "Fidélitas",
@@ -388,8 +385,8 @@
     },
     {
       "winery": "Obelisco Estate (Apple Farm Village)",
-      "status": "site-unreachable",
-      "error": "fetch failed"
+      "status": "no-events-found",
+      "platform": "wordpress"
     },
     {
       "winery": "Obelisco Estate (Warehouse District)",
@@ -434,7 +431,7 @@
       "status": "ok",
       "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 13,
+      "count": 12,
       "eventPage": "https://www.prohibitioncellars.com/events-1"
     },
     {
@@ -537,8 +534,11 @@
     },
     {
       "winery": "Tsillan Cellars",
-      "status": "site-unreachable",
-      "error": "fetch failed"
+      "status": "ok",
+      "strategy": "tribe",
+      "platform": "wordpress",
+      "count": 16,
+      "eventPage": "https://tsillancellars.com/"
     },
     {
       "winery": "Two Vintners",
@@ -581,11 +581,8 @@
     },
     {
       "winery": "Watts Brewing Company",
-      "status": "ok",
-      "strategy": "squarespace",
-      "platform": "squarespace",
-      "count": 1,
-      "eventPage": "https://wattsbrewingcompany.com/events"
+      "status": "no-events-found",
+      "platform": "squarespace"
     },
     {
       "winery": "Wilridge Pie & Wine Bar",
@@ -602,7 +599,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 3,
+      "count": 2,
       "eventPage": "https://witcellars.com/"
     },
     {
