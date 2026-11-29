@@ -239,6 +239,22 @@
         "2026-12-25"
       ],
       "description": "Live music every Friday and Saturday evening, 7-9pm, at the Apple Farm Village tasting room. 21+. Reservations recommended on weekends."
+    },
+    {
+      "title": "Live Music at Freebush Cellars",
+      "category": "music",
+      "location": "Freebush Cellars, 19495 144th Ave NE Ste B235, Woodinville, WA 98072",
+      "weekdays": [
+        5,
+        6
+      ],
+      "start": "18:00",
+      "end": "21:00",
+      "url": "https://www.exploretock.com/freebushcellars",
+      "skipDates": [
+        "2026-12-25"
+      ],
+      "description": "Live music every Friday and Saturday night, 6-9pm. Well-behaved dogs welcome. Tickets and reservations on Tock."
     }
   ]
 }
