@@ -1,153 +1,8 @@
 {
-  "updatedAt": "2026-11-29T01:48:55.935Z",
+  "updatedAt": "2026-11-29T21:02:46.306Z",
   "windowDays": 90,
-  "count": 736,
+  "count": 733,
   "events": [
-    {
-      "id": "manual-Sarah Brunner at Freebush Cellars-2026-11-29T02:00:00.000Z",
-      "title": "Sarah Brunner at Freebush Cellars",
-      "category": "music",
-      "start": "2026-11-29T02:00:00.000Z",
-      "location": "Freebush Cellars, 19495 144th Ave NE Ste B235, Woodinville, WA 98072",
-      "url": "https://www.exploretock.com/freebushcellars/event/616027/sarah-brunner",
-      "description": "Acoustic Americana with Sarah Brunner, 6-9pm.",
-      "source": "Manually added",
-      "end": "2026-11-29T05:00:00.000Z"
-    },
-    {
-      "id": "manual-Live Music at The Shed-2026-11-29T02:00:00.000Z",
-      "title": "Live Music at The Shed",
-      "category": "music",
-      "start": "2026-11-29T02:00:00.000Z",
-      "location": "The Shed at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-29T02:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-29T02:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-11-29t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
-      "title": "Live Music at Patterson Cellars (Hollywood Hill)",
-      "category": "music",
-      "start": "2026-11-29T02:00:00.000Z",
-      "end": "2026-11-29T04:00:00.000Z",
-      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA 98072",
-      "url": "https://www.pattersoncellars.com/hollywood-hill-wine-tasting-room",
-      "description": "Live music Friday and Saturday nights, 6-8pm, at the Hollywood Hill tasting room.",
-      "source": "Recurring"
-    },
-    {
-      "id": "rec-2026-11-29t02-00-00-000z-live-music-at-gorman-winery-hollywood-hill-",
-      "title": "Live Music at Gorman Winery (Hollywood Hill)",
-      "category": "music",
-      "start": "2026-11-29T02:00:00.000Z",
-      "end": "2026-11-29T04:00:00.000Z",
-      "location": "Gorman Winery, 14505 148th Ave NE, Woodinville, WA 98072",
-      "url": "https://www.gormanwinery.com/",
-      "description": "Live music Friday and Saturday evenings at the Hollywood Hill tasting room (The Station).",
-      "source": "Recurring"
-    },
-    {
-      "id": "rec-2026-11-29t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
-      "title": "Live Music at Fireside Lounge (Willows Lodge)",
-      "category": "music",
-      "start": "2026-11-29T02:00:00.000Z",
-      "end": "2026-11-29T04:30:00.000Z",
-      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
-      "url": "https://www.willowslodge.com/events/",
-      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Jonathan Sherrill at Obelisco-2026-11-29T03:00:00.000Z",
-      "title": "Jonathan Sherrill at Obelisco",
-      "category": "music",
-      "start": "2026-11-29T03:00:00.000Z",
-      "location": "Obelisco Estate, Apple Farm Village Tasting Room, 14525 148th Ave NE, Suite 121, Woodinville, WA 98072",
-      "url": "https://www.cellarpass.com/business/obelisco-estate-winery?eventId=30639&date=11%2f28%2f2026&book=true",
-      "description": "Live music, 7-9pm, at the Apple Farm Village tasting room. 21+.",
-      "source": "Manually added",
-      "end": "2026-11-29T05:00:00.000Z"
-    },
-    {
-      "id": "winery-Alexandria Nicole Cellars-Social Sundays: New Connections-2026-11-29T08:00:00.000Z",
-      "title": "Social Sundays: New Connections",
-      "category": "food-drink",
-      "start": "2026-11-29T08:00:00.000Z",
-      "location": "All Locations",
-      "url": "https://www.alexandrianicolecellars.com/event/social-sundays-new-connections/2026-11-29/",
-      "description": "@ Come Curious. Leave Connected Social Sundays is your invitation to show up solo and leave with new connections. Designed with singles in mind, this is a relaxed, welcoming space to meet new people, spark real conversations, and enjoy a glass of wine without the pressure of a fo",
-      "source": "Alexandria Nicole Cellars"
-    },
-    {
-      "id": "winery-Prohibition Cellars-Yoga uncorked-2026-11-29T18:30:00.423Z",
-      "title": "Yoga uncorked",
-      "category": "food-drink",
-      "start": "2026-11-29T18:30:00.423Z",
-      "location": "Prohibition Cellars, 19501 144th Ave NE F-900, Woodinville, WA 98072",
-      "url": "https://www.prohibitioncellars.com/events-1/n7mhrt4ff22e5cp-wmctr-xm2ca-2cwe2-xx2h6-ya866-nh7xb-rndx7-akrpd-7ja58-3wdxs-w4gb9-4cp99-pcptb-45n6c-29k3z-5k5ns-lwyt2",
-      "description": "Start your Sunday morning in the best way! Prohibition Cellars will host Yoga Uncorked for a morning of yoga followed by wine. Whether you’re brand new to yoga or a seasoned practitioner, a skilled instructor will guide you and help adjust and adapt the practice during class as n",
-      "source": "Prohibition Cellars"
-    },
-    {
-      "id": "winery-Evergreen Family Wines-Sip Back Sundays | All Locations-2026-11-29T20:00:00.000Z",
-      "title": "Sip Back Sundays | All Locations",
-      "category": "food-drink",
-      "start": "2026-11-29T20:00:00.000Z",
-      "location": "",
-      "url": "https://evergreenfamilywines.com/event/sip-back-sundays/2026-11-29/",
-      "description": "<p>Sundays deserves a little treat. Join us for Sip Back Sundays Happy Hour and enjoy special pricing on wines by the glass in a cozy, relaxed atmosphere. Grab a friend and let us pour you something delicious.</p>\\n",
-      "source": "Evergreen Family Wines"
-    },
-    {
-      "id": "winery-Wit Cellars-Holiday Sip & Shop – Woodinville Warehouse Wineries-2026-11-29T20:00:00.000Z",
-      "title": "Holiday Sip & Shop – Woodinville Warehouse Wineries",
-      "category": "food-drink",
-      "start": "2026-11-29T20:00:00.000Z",
-      "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville",
-      "url": "https://witcellars.com/event/holiday-sip-shop-woodinville-warehouse-wineries/2026-11-29/",
-      "description": "Sip, shop, and celebrate the holiday season in Woodinville! Join us November 28–29 for the Woodinville Warehouse Wineries Holiday Sip & Shop , a festive weekend featuring 20+ wineries and 50+ local vendors! Discover unique holiday gifts, enjoy wine specials and tasty treats, and",
-      "source": "Wit Cellars"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-29T21:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-29T21:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "winery-Watts Brewing Company-Drone Racing-2026-11-29T21:00:00.422Z",
-      "title": "Drone Racing",
-      "category": "food-drink",
-      "start": "2026-11-29T21:00:00.422Z",
-      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
-      "url": "https://wattsbrewingcompany.com/events/2025/11/23/drone-racing-nfeaf",
-      "description": "Come check out FPV Racing Seattle's drone racing league, Sundays in the brewery! These talented pilots zip their remote controlled \"Tiny Whoop\" drones through a course that winds around the brewing equipment. A tiny camera mounted to the top of the drone captures a first person v",
-      "source": "Watts Brewing Company"
-    },
-    {
-      "id": "winery-Evergreen Family Wines-Seahawks vs 49ers | All Locations-2026-11-29T21:25:00.000Z",
-      "title": "Seahawks vs 49ers | All Locations",
-      "category": "community",
-      "start": "2026-11-29T21:25:00.000Z",
-      "location": "",
-      "url": "https://evergreenfamilywines.com/event/seahawks-vs-49ers-all-locations-2/",
-      "description": "<p>Get ready to cheer, sip, and celebrate! 💙💚 Join us on select Sundays at Evergreen and catch the game while enjoying $12 tastings for the 12th and select premium glass pours for just $12. 📣 $12 Tastings for the 12th 🍷 $12 Select Premium Glass Pours 🏈 Seahawks on the",
-      "source": "Evergreen Family Wines"
-    },
     {
       "id": "winery-Synne Cellars-Watch Party: Seahawks vs. 49ers-2026-11-29T21:25:00.000Z",
       "title": "Watch Party: Seahawks vs. 49ers",
@@ -743,16 +598,6 @@
       "source": "425 Cellars"
     },
     {
-      "id": "winery-Evergreen Family Wines-Knotty Thursdays | Woodinville-2026-12-04T01:30:00.000Z",
-      "title": "Knotty Thursdays | Woodinville",
-      "category": "food-drink",
-      "start": "2026-12-04T01:30:00.000Z",
-      "location": "Woodinville Tasting Room, 14450 Redmond-Woodinville Rd NE, Woodinville, WA",
-      "url": "https://evergreenfamilywines.com/event/knotty-thursdays-woodinville/2026-12-03/",
-      "description": "<p>Get a little knotty with us every second Thursday of the month! Bring your knitting, crochet, or current crafty project and settle in for a relaxed evening of wine, creativity, and good company. Knotty Thursday is all about making something with your hands, enjoying a gr",
-      "source": "Evergreen Family Wines"
-    },
-    {
       "id": "manual-The Summit: 16-Course Chef's Counter Dinner-2026-12-04T01:30:00.000Z",
       "title": "The Summit: 16-Course Chef's Counter Dinner",
       "category": "food-drink",
@@ -813,6 +658,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-04T08:00:00.000Z",
+      "title": "CHELAN – Fireside Fare",
+      "category": "food-drink",
+      "start": "2026-12-04T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/chelan-fireside-fare-3/",
+      "description": "Cozy up in the Tasting Room with our Fireside Fare menu — a seasonal lineup of chef-crafted bites and snacks that pair perfectly with your favorite Tsillan Cellars wines. 🥂🔥 Details: Fridays 3:00-5:00 PM Saturdays 12:00-5:00 PM Stay tuned to our calendar for special bonus days!",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-04T19:00:00.000Z",
@@ -924,6 +779,16 @@
       "url": "https://thesomm.com/happenings",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: 2024 Red Vintage Tasting-2026-12-05T02:00:00.000Z",
+      "title": "WOODINVILLE: 2024 Red Vintage Tasting",
+      "category": "food-drink",
+      "start": "2026-12-05T02:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/woodinville-2024-red-vintage-tasting/",
+      "description": "Tasting of the 2024 Red Vintage An Exclusive Wine Club Event Woodinville – Friday, Dec. 4th 6-8pm We are excited to announce our Fourth Red Vintage Preview Event! Head Winemaker Garrett Grubbs and Vineyard Manager/Assistant Winemaker Nic Stevens can’t wait to share this incredibl",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "manual-Tyler McGinnis at Freebush Cellars-2026-12-05T02:00:00.000Z",
@@ -1079,6 +944,16 @@
       "url": "https://www.prohibitioncellars.com/events-1/chimney-cakes-ferk7-36cea-mg97a-awjd5-lymf8-cpb3d",
       "description": "We will have one of our favorite holiday treats here again this holiday season: chimney cakes! Courtesy of Turul Foods, chimney cakes will be available for purchase, made fresh to order. Delicious dough slowly turned over a gas grill and rolled in a variety of yummy flavors from",
       "source": "Prohibition Cellars"
+    },
+    {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: 2024 Red Vintage Tasting-2026-12-05T20:30:00.000Z",
+      "title": "WOODINVILLE: 2024 Red Vintage Tasting",
+      "category": "food-drink",
+      "start": "2026-12-05T20:30:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/woodinville-2024-red-vintage-tasting-2/",
+      "description": "Tasting of the 2024 Red Vintage An Exclusive Wine Club Event Woodinville – Saturday, Dec. 5th 12:30-2:30pm We are excited to announce our Fourth Red Vintage Preview Event! Head Winemaker Garrett Grubbs and Vineyard Manager/Assistant Winemaker Nic Stevens can’t wait to share this",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "winery-Elk Haven Winery & Rainfire Distillery-Holiday Pop-Up with Amy’s Paper Garden-2026-12-05T21:00:00.000Z",
@@ -1980,6 +1855,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-11T08:00:00.000Z",
+      "title": "CHELAN – Fireside Fare",
+      "category": "food-drink",
+      "start": "2026-12-11T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/chelan-fireside-fare-4/",
+      "description": "Cozy up in the Tasting Room with our Fireside Fare menu — a seasonal lineup of chef-crafted bites and snacks that pair perfectly with your favorite Tsillan Cellars wines. 🥂🔥 Details: Fridays 3:00-5:00 PM Saturdays 12:00-5:00 PM Stay tuned to our calendar for special bonus days!",
+      "source": "Tsillan Cellars"
+    },
+    {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-11T19:00:00.000Z",
       "title": "Von's WA Resident Weekday Lunch: 20% Off Until 2pm",
       "category": "food-drink",
@@ -2275,6 +2160,16 @@
       "url": "https://www.ste-michelle.com/visit-us/experiences",
       "description": "Live music from local Seattle-area musicians, 5-7pm, in the tasting room. Held select Friday and Saturday nights; check ste-michelle.com for the artist. Wine by the glass and Chateau Kitchen food available. All ages.",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: A Very Merry Sherry Muchira Concert-2026-12-13T02:00:00.000Z",
+      "title": "WOODINVILLE: A Very Merry Sherry Muchira Concert",
+      "category": "music",
+      "start": "2026-12-13T02:00:00.000Z",
+      "location": "Woodinville Tasting Room, 13550 NE Village Sq. Dr. Unit #1070, Woodinville",
+      "url": "https://tsillancellars.com/event/a-very-merry-sherry-muchira-concert/",
+      "description": "A Very Merry Sherry Muchira Concert Celebrate the holiday season at the Woodinville tasting room with live music featuring Sherry Muchira! Listen to holiday classics live and enjoy wine and small bites with family and friends. Date: Saturday, December 12th Time: 6-8pm Location: W",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "manual-Live Music at The Shed-2026-12-13T02:00:00.000Z",
@@ -3014,6 +2909,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-18T08:00:00.000Z",
+      "title": "CHELAN – Fireside Fare",
+      "category": "food-drink",
+      "start": "2026-12-18T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/chelan-fireside-fare-5/",
+      "description": "Cozy up in the Tasting Room with our Fireside Fare menu — a seasonal lineup of chef-crafted bites and snacks that pair perfectly with your favorite Tsillan Cellars wines. 🥂🔥 Details: Fridays 3:00-5:00 PM Saturdays 12:00-5:00 PM Stay tuned to our calendar for special bonus days!",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-18T19:00:00.000Z",
@@ -7686,6 +7591,72 @@
       "description": "Opening night. Runs Feb 26-Mar 21, 2027: Fridays and Saturdays 7:30pm, Sundays 2pm. Optional dinner theater with The Restaurant at DeLille. Tickets on Ludus.",
       "source": "Manually added",
       "through": "2027-03-21"
+    },
+    {
+      "id": "rec-2027-02-27t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
+      "title": "Happy Hour at The Restaurant at DeLille",
+      "category": "food-drink",
+      "start": "2027-02-27T22:30:00.000Z",
+      "end": "2027-02-28T01:00:00.000Z",
+      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
+      "url": "https://delillecellars.com/restaurant/",
+      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
+      "title": "Live Music at Patterson Cellars (Hollywood Hill)",
+      "category": "music",
+      "start": "2027-02-28T02:00:00.000Z",
+      "end": "2027-02-28T04:00:00.000Z",
+      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA 98072",
+      "url": "https://www.pattersoncellars.com/hollywood-hill-wine-tasting-room",
+      "description": "Live music Friday and Saturday nights, 6-8pm, at the Hollywood Hill tasting room.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t02-00-00-000z-live-music-at-gorman-winery-hollywood-hill-",
+      "title": "Live Music at Gorman Winery (Hollywood Hill)",
+      "category": "music",
+      "start": "2027-02-28T02:00:00.000Z",
+      "end": "2027-02-28T04:00:00.000Z",
+      "location": "Gorman Winery, 14505 148th Ave NE, Woodinville, WA 98072",
+      "url": "https://www.gormanwinery.com/",
+      "description": "Live music Friday and Saturday evenings at the Hollywood Hill tasting room (The Station).",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
+      "title": "Live Music at Fireside Lounge (Willows Lodge)",
+      "category": "music",
+      "start": "2027-02-28T02:00:00.000Z",
+      "end": "2027-02-28T04:30:00.000Z",
+      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
+      "url": "https://www.willowslodge.com/events/",
+      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t02-00-00-000z-live-music-at-freebush-cellars",
+      "title": "Live Music at Freebush Cellars",
+      "category": "music",
+      "start": "2027-02-28T02:00:00.000Z",
+      "end": "2027-02-28T05:00:00.000Z",
+      "location": "Freebush Cellars, 19495 144th Ave NE Ste B235, Woodinville, WA 98072",
+      "url": "https://www.exploretock.com/freebushcellars",
+      "description": "Live music every Friday and Saturday night, 6-9pm. Well-behaved dogs welcome. Tickets and reservations on Tock.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t03-00-00-000z-live-music-at-obelisco",
+      "title": "Live Music at Obelisco",
+      "category": "music",
+      "start": "2027-02-28T03:00:00.000Z",
+      "end": "2027-02-28T05:00:00.000Z",
+      "location": "Obelisco Estate, Apple Farm Village Tasting Room, 14525 148th Ave NE, Suite 121, Woodinville, WA 98072",
+      "url": "https://obelisco.com/events-dinners/",
+      "description": "Live music every Friday and Saturday evening, 7-9pm, at the Apple Farm Village tasting room. 21+. Reservations recommended on weekends.",
+      "source": "Recurring"
     },
     {
       "id": "manual-Dream Hou$e at Woodinville Repertory Theatre-2027-05-01T02:30:00.000Z",
