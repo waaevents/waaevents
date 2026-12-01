@@ -1,142 +1,8 @@
 {
-  "updatedAt": "2026-11-29T21:02:46.306Z",
+  "updatedAt": "2026-12-01T03:21:57.068Z",
   "windowDays": 90,
-  "count": 733,
+  "count": 732,
   "events": [
-    {
-      "id": "winery-Synne Cellars-Watch Party: Seahawks vs. 49ers-2026-11-29T21:25:00.000Z",
-      "title": "Watch Party: Seahawks vs. 49ers",
-      "category": "community",
-      "start": "2026-11-29T21:25:00.000Z",
-      "location": "Synne Cellars Tasting Room at Hollywood Schoolhouse, 14810 NE 145th Street, Suite B, Woodinville",
-      "url": "https://www.synnecellars.com/event/watch-party-seahawks-vs-49ers/",
-      "description": "Seahawks vs. 49ers Watch Party at Synne Cellars 🏈 Spend your Sunday cheering on the Seahawks with us at the Hollywood Schoolhouse! Seattle takes on San Francisco on Sunday, November 29, with kickoff at 1:25 PM. Bring your game-day crew, wear your Seahawks colors, and enjoy some",
-      "source": "Synne Cellars"
-    },
-    {
-      "id": "winery-Village Wines-Game Day: Hawks Pass Menu & Watch Party-2026-11-29T21:25:00.000Z",
-      "title": "Game Day: Hawks Pass Menu & Watch Party",
-      "category": "community",
-      "start": "2026-11-29T21:25:00.000Z",
-      "location": "Village Wines, 14450 Redmond - Woodinville Road Northeast, Woodinville",
-      "url": "https://www.myvillagewines.com/event/game-day-hawks-pass-menu-watch-party-9/",
-      "description": "Seahawks Watch Party at Village! Football is better together, and Village Wines is the place to watch it! Let us handle the food prep, game-day shopping, dishes, and entertaining! Join us for a Seahawks Watch Party with a lively crowd, great food, and every play on one of our fiv",
-      "source": "Village Wines"
-    },
-    {
-      "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-11-29T22:00:00.000Z",
-      "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
-      "category": "food-drink",
-      "start": "2026-11-29T22:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Kristi Lynn at Brian Carter Cellars-2026-11-29T22:00:00.000Z",
-      "title": "Kristi Lynn at Brian Carter Cellars",
-      "category": "music",
-      "start": "2026-11-29T22:00:00.000Z",
-      "location": "Brian Carter Cellars, 17140 135th Ave NE, Woodinville, WA 98072",
-      "url": "https://briancartercellars.com/woodinville/events",
-      "description": "Live music every Sunday, 2-4pm, at the Woodinville Tasting Room & Bistro. Walk-ins welcome, reservations recommended.",
-      "source": "Manually added",
-      "end": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "rec-2026-11-29t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
-      "title": "Happy Hour at The Restaurant at DeLille",
-      "category": "food-drink",
-      "start": "2026-11-29T22:30:00.000Z",
-      "end": "2026-11-30T01:00:00.000Z",
-      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
-      "url": "https://delillecellars.com/restaurant/",
-      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Jarrett Renshaw at From The Sky Down-2026-11-29T23:00:00.000Z",
-      "title": "Jarrett Renshaw at From The Sky Down",
-      "category": "music",
-      "start": "2026-11-29T23:00:00.000Z",
-      "location": "Matthews Winery & From The Sky Down, 16116 140th Pl NE, Woodinville, WA 98072",
-      "url": "https://fromtheskydown.com/events",
-      "description": "Live music Sundays, 3-6pm, on the farm.",
-      "source": "Manually added",
-      "end": "2026-11-30T02:00:00.000Z"
-    },
-    {
-      "id": "10000443-1795966200-1795973400@425cellars.com",
-      "title": "Live Music with D.S. Wilson",
-      "category": "music",
-      "start": "2026-11-29T23:30:00.000Z",
-      "location": "425 Cellars Tasting room, 14525 148th Avenue Northeast #suite 211, Woodinville, WA, 98072, United States",
-      "url": "https://425cellars.com/event/live-music-with-d-s-wilson/",
-      "description": "Close out the month with live jazz from D.S. Wilson, a Billboard Artist and Seattle-based multi-instrumentalist specializing in saxophone and piano/keys. Enjoy an afternoon of polished live music and wine at 425 Cellars. Complimentary admission with the purchase of wine, plus 20%",
-      "source": "425 Cellars"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-30T00:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-30T00:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Industry Night at The SOMM (5pm to close)-2026-11-30T01:00:00.000Z",
-      "title": "Industry Night at The SOMM (5pm to close)",
-      "category": "food-drink",
-      "start": "2026-11-30T01:00:00.000Z",
-      "location": "Bin 47 and The Shed at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-11-30t01-00-00-000z-industry-night-at-flatstick-pub",
-      "title": "Industry Night at Flatstick Pub",
-      "category": "food-drink",
-      "start": "2026-11-30T01:00:00.000Z",
-      "timeTBA": true,
-      "location": "Flatstick Pub, 13205 NE 175th St, Woodinville, WA 98072",
-      "url": "https://flatstickpub.com/woodinville/",
-      "description": "Sunday Industry Night. Flatstick hasn't posted the Woodinville hours or specials online; the pub is open Sundays 11am-11pm. Call (425) 414-6151 to confirm.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-30T02:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-30T02:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "winery-Patterson Cellars-Live Music at Hollywood Hill: Walker Sherman-2026-11-30T02:00:00.134Z",
-      "title": "Live Music at Hollywood Hill: Walker Sherman",
-      "category": "music",
-      "start": "2026-11-30T02:00:00.134Z",
-      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA, 98072",
-      "url": "https://www.pattersoncellars.com/events/2026/11/29/live-music-at-hollywood-hill-walker-sherman",
-      "description": "",
-      "source": "Patterson Cellars"
-    },
-    {
-      "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-11-30T19:00:00.000Z",
-      "title": "Von's WA Resident Weekday Lunch: 20% Off Until 2pm",
-      "category": "food-drink",
-      "start": "2026-11-30T19:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
     {
       "id": "rec-2026-11-30t19-00-00-000z-happy-hour-monday-at-patterson-cellars-hollywood-hill-",
       "title": "Happy Hour Monday at Patterson Cellars (Hollywood Hill)",
@@ -149,85 +15,15 @@
       "source": "Recurring"
     },
     {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-11-30T21:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-11-30T21:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-11-30T22:00:00.000Z",
-      "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
-      "category": "food-drink",
-      "start": "2026-11-30T22:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-11-30t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
-      "title": "Happy Hour at The Restaurant at DeLille",
-      "category": "food-drink",
-      "start": "2026-11-30T22:30:00.000Z",
-      "end": "2026-12-01T01:00:00.000Z",
-      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
-      "url": "https://delillecellars.com/restaurant/",
-      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-12-01T00:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-12-01T00:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "winery-Alexandria Nicole Cellars-Bunco Nights (No Fee)-2026-12-01T01:00:00.000Z",
-      "title": "Bunco Nights (No Fee)",
-      "category": "community",
-      "start": "2026-12-01T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
-      "url": "https://www.alexandrianicolecellars.com/event/bunco-nights-no-fee/2026-11-30/",
-      "description": "@ Ready to roll? Join us every Monday for a lively evening of Bunco, bold pours, and just the right amount of friendly competition. Whether you’re a seasoned dice-shaker or have no idea what “Bunco!” even means yet, you’re in the right place. We’ll teach you everything you need t",
-      "source": "Alexandria Nicole Cellars"
-    },
-    {
-      "id": "manual-Bunco Night at Alexandria Nicole Cellars-2026-12-01T01:00:00.000Z",
-      "title": "Bunco Night at Alexandria Nicole Cellars",
-      "category": "food-drink",
-      "start": "2026-12-01T01:00:00.000Z",
-      "location": "Alexandria Nicole Cellars, 17140 135th Ave NE Bldg 2D Ste 1010, Woodinville, WA 98072",
-      "url": "https://www.alexandrianicolecellars.com/event/bunco-nights-no-fee/",
-      "description": "Weekly Monday Bunco, 5-7pm. No fee. Bring a small prize (up to $10) for the pool and get half off your first glass.",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Live Music at Bin 47-2026-12-01T02:00:00.000Z",
-      "title": "Live Music at Bin 47",
+      "id": "rec-2026-12-01t02-00-00-000z-live-music-at-bin-47-the-somm-",
+      "title": "Live Music at Bin 47 (The SOMM)",
       "category": "music",
       "start": "2026-12-01T02:00:00.000Z",
+      "end": "2026-12-01T05:00:00.000Z",
       "location": "Bin 47 at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
       "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Game Night at the Cut Shop-2026-12-01T03:00:00.000Z",
-      "title": "Game Night at the Cut Shop",
-      "category": "food-drink",
-      "start": "2026-12-01T03:00:00.000Z",
-      "location": "Woodinville Cut Shop, 12801 NE 175th St, Woodinville, WA 98072",
-      "url": "https://www.woodinvillecutshop.com/",
-      "description": "Weekly Monday game night, board games, cards and tabletop RPGs at the Cut Shop, running until close.",
-      "source": "Manually added"
+      "description": "Live music in Bin 47 every Monday and Tuesday evening, 6-9pm. The Shed has music Friday and Saturday.",
+      "source": "Recurring"
     },
     {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-01T19:00:00.000Z",
@@ -240,14 +36,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-Taco Tuesdays @ Woodin Creek-2026-12-01T20:00:00.000Z",
+      "id": "10002498-1796126400-1796151600@www.alexandrianicolecellars.com",
       "title": "Taco Tuesdays @ Woodin Creek",
-      "category": "food-drink",
+      "category": "community",
       "start": "2026-12-01T20:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
       "url": "https://www.alexandrianicolecellars.com/event/taco-tuesdays-woodin-creek/2026-12-01/",
-      "description": "@ Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will al",
-      "source": "Alexandria Nicole Cellars"
+      "description": "Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will also",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Tuesday ReWined at EFESTĒ-2026-12-01T20:00:00.000Z",
@@ -322,14 +118,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-“No Fee” Bingo Nights at Woodin Creek-2026-12-02T01:00:00.000Z",
-      "title": "“No Fee” Bingo Nights at Woodin Creek",
+      "id": "10001744-1796144400-1796151600@www.alexandrianicolecellars.com",
+      "title": "\"No Fee\" Bingo Nights at Woodin Creek",
       "category": "community",
       "start": "2026-12-02T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
       "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2026-12-01/",
-      "description": "@ Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or n",
-      "source": "Alexandria Nicole Cellars"
+      "description": "Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or new",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Bingo Night at Alexandria Nicole Cellars-2026-12-02T01:00:00.000Z",
@@ -598,6 +394,16 @@
       "source": "425 Cellars"
     },
     {
+      "id": "winery-Evergreen Family Wines-Knotty Thursdays | Woodinville-2026-12-04T01:30:00.000Z",
+      "title": "Knotty Thursdays | Woodinville",
+      "category": "food-drink",
+      "start": "2026-12-04T01:30:00.000Z",
+      "location": "Woodinville Tasting Room, 14450 Redmond-Woodinville Rd NE, Woodinville, WA",
+      "url": "https://evergreenfamilywines.com/event/knotty-thursdays-woodinville/2026-12-03/",
+      "description": "<p>Get a little knotty with us every second Thursday of the month! Bring your knitting, crochet, or current crafty project and settle in for a relaxed evening of wine, creativity, and good company. Knotty Thursday is all about making something with your hands, enjoying a gr",
+      "source": "Evergreen Family Wines"
+    },
+    {
       "id": "manual-The Summit: 16-Course Chef's Counter Dinner-2026-12-04T01:30:00.000Z",
       "title": "The Summit: 16-Course Chef's Counter Dinner",
       "category": "food-drink",
@@ -667,6 +473,16 @@
       "location": "",
       "url": "https://tsillancellars.com/event/chelan-fireside-fare-3/",
       "description": "Cozy up in the Tasting Room with our Fireside Fare menu — a seasonal lineup of chef-crafted bites and snacks that pair perfectly with your favorite Tsillan Cellars wines. 🥂🔥 Details: Fridays 3:00-5:00 PM Saturdays 12:00-5:00 PM Stay tuned to our calendar for special bonus days!",
+      "source": "Tsillan Cellars"
+    },
+    {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: Tasting Room Closed-2026-12-04T08:00:00.000Z",
+      "title": "WOODINVILLE: Tasting Room Closed",
+      "category": "food-drink",
+      "start": "2026-12-04T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/woodinville-tasting-room-closed/",
+      "description": "Our Tasting Room will be closed for private events on 12/4-12/6 and the following week on 12/9-12/11. Please view our Woodinville page for info on our regular hours and holiday hours as well!",
       "source": "Tsillan Cellars"
     },
     {
@@ -781,6 +597,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Two Vintners-Under The Puddle (Woodinville) — Two Vintners: Washington Winery | Wineries Near Seattle-2026-12-05T02:00:00.000Z",
+      "title": "Under The Puddle (Woodinville) — Two Vintners: Washington Winery | Wineries Near Seattle",
+      "category": "community",
+      "start": "2026-12-05T02:00:00.000Z",
+      "location": "Two Vintners, 18576 142nd Avenue Northeast Woodinville, WA, 98072 United States",
+      "url": "",
+      "description": "",
+      "source": "Two Vintners"
+    },
+    {
       "id": "winery-Tsillan Cellars-WOODINVILLE: 2024 Red Vintage Tasting-2026-12-05T02:00:00.000Z",
       "title": "WOODINVILLE: 2024 Red Vintage Tasting",
       "category": "food-drink",
@@ -818,6 +644,16 @@
       "start": "2026-12-05T02:00:00.000Z",
       "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
       "url": "https://thesomm.com/happenings",
+      "description": "",
+      "source": "Manually added"
+    },
+    {
+      "id": "manual-Friday Live Music at Two Vintners-2026-12-05T02:00:00.000Z",
+      "title": "Friday Live Music at Two Vintners",
+      "category": "music",
+      "start": "2026-12-05T02:00:00.000Z",
+      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
+      "url": "https://www.twovintners.com/",
       "description": "",
       "source": "Manually added"
     },
@@ -883,16 +719,6 @@
       "url": "https://www.prohibitioncellars.com/events-1/the-industrials-zjsmd-9g4w9-gz34k-g74zg",
       "description": "Laurel Canyon Legacy celebrates the explosion of popular music that came out of LA’s Laurel Canyon in the mid-60s as folk music blended with rock and went electric. Come let us take you on a musical journey through the 60’s and 70’s as we perform your favorite songs by groups lik",
       "source": "Prohibition Cellars"
-    },
-    {
-      "id": "winery-Two Vintners-Under The Puddle (Woodinville)-2026-12-05T02:00:00.394Z",
-      "title": "Under The Puddle (Woodinville)",
-      "category": "music",
-      "start": "2026-12-05T02:00:00.394Z",
-      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
-      "url": "https://www.twovintners.com/all-events-/under-the-puddle-live-music-woodinville",
-      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
-      "source": "Two Vintners"
     },
     {
       "id": "rec-2026-12-05t02-30-00-000z-first-friday-live-music-at-fid-litas",
@@ -974,6 +800,16 @@
       "url": "https://thesomm.com/happenings",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Evergreen Family Wines-Live Music by King Dre | Woodinville-2026-12-05T22:00:00.000Z",
+      "title": "Live Music by King Dre | Woodinville",
+      "category": "music",
+      "start": "2026-12-05T22:00:00.000Z",
+      "location": "Woodinville Tasting Room, 14450 Redmond-Woodinville Rd NE, Woodinville, WA",
+      "url": "https://evergreenfamilywines.com/event/live-music-by-king-dre-woodinville-5/2026-12-05/",
+      "description": "<p>Live music by King Dre in Woodinville! Enjoy live music, premium WA Wine, and great ambiance.</p>\\n",
+      "source": "Evergreen Family Wines"
     },
     {
       "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-12-05T22:00:00.000Z",
@@ -1110,6 +946,16 @@
       "url": "https://www.alexandrianicolecellars.com/event/social-sundays-new-connections/2026-12-06/",
       "description": "@ Come Curious. Leave Connected Social Sundays is your invitation to show up solo and leave with new connections. Designed with singles in mind, this is a relaxed, welcoming space to meet new people, spark real conversations, and enjoy a glass of wine without the pressure of a fo",
       "source": "Alexandria Nicole Cellars"
+    },
+    {
+      "id": "winery-Evergreen Family Wines-Sip Back Sundays | All Locations-2026-12-06T20:00:00.000Z",
+      "title": "Sip Back Sundays | All Locations",
+      "category": "food-drink",
+      "start": "2026-12-06T20:00:00.000Z",
+      "location": "",
+      "url": "https://evergreenfamilywines.com/event/sip-back-sundays/2026-12-06/",
+      "description": "<p>Sundays deserves a little treat. Join us for Sip Back Sundays Happy Hour and enjoy special pricing on wines by the glass in a cozy, relaxed atmosphere. Grab a friend and let us pour you something delicious.</p>\\n",
+      "source": "Evergreen Family Wines"
     },
     {
       "id": "manual-Annual Sparkman x Delille Winter Market-2026-12-06T20:00:00.000Z",
@@ -1388,14 +1234,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-Bunco Nights (No Fee)-2026-12-08T01:00:00.000Z",
+      "id": "10002223-1796662800-1796670000@www.alexandrianicolecellars.com",
       "title": "Bunco Nights (No Fee)",
       "category": "community",
       "start": "2026-12-08T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
       "url": "https://www.alexandrianicolecellars.com/event/bunco-nights-no-fee/2026-12-07/",
-      "description": "@ Ready to roll? Join us every Monday for a lively evening of Bunco, bold pours, and just the right amount of friendly competition. Whether you’re a seasoned dice-shaker or have no idea what “Bunco!” even means yet, you’re in the right place. We’ll teach you everything you need t",
-      "source": "Alexandria Nicole Cellars"
+      "description": "Ready to roll? Join us every Monday for a lively evening of Bunco, bold pours, and just the right amount of friendly competition. Whether you’re a seasoned dice-shaker or have no idea what “Bunco!” even means yet, you’re in the right place. We’ll teach you everything you need to ",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Bunco Night at Alexandria Nicole Cellars-2026-12-08T01:00:00.000Z",
@@ -1569,6 +1415,16 @@
       "url": "https://www.woodincreekkitchen.com/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: Tasting Room Closed-2026-12-09T08:00:00.000Z",
+      "title": "WOODINVILLE: Tasting Room Closed",
+      "category": "food-drink",
+      "start": "2026-12-09T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/woodinville-tasting-room-closed-3/",
+      "description": "Our Tasting Room will be closed for private events on 12/4-12/6 and the following week on 12/9-12/11. Please view our Woodinville page for info on our regular hours and holiday hours as well!",
+      "source": "Tsillan Cellars"
     },
     {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-09T19:00:00.000Z",
@@ -1906,6 +1762,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Bayernmoor Cellars-Live Music at Bayernmoor – Jeannie Rak-2026-12-12T00:00:00.000Z",
+      "title": "Live Music at Bayernmoor – Jeannie Rak",
+      "category": "music",
+      "start": "2026-12-12T00:00:00.000Z",
+      "location": "Bayernmoor Woodinville Tasting Room",
+      "url": "https://bayernmoor.com/events/chill-vibes-6-2-863-240-397-186-798-454-579/",
+      "description": "Enjoy classic tunes from local artist, Jeannie Rak! Make a reservation for wine, food and fun music!",
+      "source": "Bayernmoor Cellars"
+    },
+    {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-12T00:00:00.000Z",
       "title": "Wine Blending Experience at The SOMM",
       "category": "food-drink",
@@ -1997,6 +1863,16 @@
       "source": "Manually added"
     },
     {
+      "id": "manual-Friday Live Music at Two Vintners-2026-12-12T02:00:00.000Z",
+      "title": "Friday Live Music at Two Vintners",
+      "category": "music",
+      "start": "2026-12-12T02:00:00.000Z",
+      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
+      "url": "https://www.twovintners.com/",
+      "description": "",
+      "source": "Manually added"
+    },
+    {
       "id": "rec-2026-12-12t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
       "title": "Live Music at Patterson Cellars (Hollywood Hill)",
       "category": "music",
@@ -2028,16 +1904,6 @@
       "url": "https://www.willowslodge.com/events/",
       "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
       "source": "Recurring"
-    },
-    {
-      "id": "winery-Two Vintners-Slimtones (Woodinville)-2026-12-12T02:00:00.394Z",
-      "title": "Slimtones (Woodinville)",
-      "category": "music",
-      "start": "2026-12-12T02:00:00.394Z",
-      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
-      "url": "https://www.twovintners.com/all-events-/slimtones-live-music-woodinville",
-      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
-      "source": "Two Vintners"
     },
     {
       "id": "manual-Comedy Night at Love That Red Winery-2026-12-12T03:00:00.000Z",
@@ -2726,6 +2592,16 @@
       "source": "LaShellé Wines"
     },
     {
+      "id": "winery-Bayernmoor Cellars-5th Annual Holiday Trivia-2026-12-17T02:00:00.000Z",
+      "title": "5th Annual Holiday Trivia",
+      "category": "food-drink",
+      "start": "2026-12-17T02:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/4th-annual-holiday-trivia-973/",
+      "description": "Gather a team to compete in our highly popular 5th annual holiday trivia! Reservations highly recommended, call the tasting room at 425-216-3300 or make one online to secure your spot.",
+      "source": "Bayernmoor Cellars"
+    },
+    {
       "id": "rec-2026-12-17t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
       "title": "Live Music at Fireside Lounge (Willows Lodge)",
       "category": "music",
@@ -2962,6 +2838,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Bayernmoor Cellars-Live Music at Bayernmoor – Jarrett Renshaw-2026-12-19T00:00:00.000Z",
+      "title": "Live Music at Bayernmoor – Jarrett Renshaw",
+      "category": "music",
+      "start": "2026-12-19T00:00:00.000Z",
+      "location": "Bayernmoor Woodinville Tasting Room",
+      "url": "https://bayernmoor.com/events/chill-vibes-6-2-863-240-397-186-798-454-579-904/",
+      "description": "Enjoy classic tunes from local artist, Jarrett Renshaw! Make a reservation for wine, food and fun music!",
+      "source": "Bayernmoor Cellars"
+    },
+    {
       "id": "manual-Jarrett Renshaw at Bayernmoor Cellars-2026-12-19T00:00:00.000Z",
       "title": "Jarrett Renshaw at Bayernmoor Cellars",
       "category": "music",
@@ -3053,6 +2939,16 @@
       "source": "Manually added"
     },
     {
+      "id": "manual-Friday Live Music at Two Vintners-2026-12-19T02:00:00.000Z",
+      "title": "Friday Live Music at Two Vintners",
+      "category": "music",
+      "start": "2026-12-19T02:00:00.000Z",
+      "location": "Two Vintners, 18570 142nd Ave NE, Woodinville, WA 98072",
+      "url": "https://www.twovintners.com/",
+      "description": "",
+      "source": "Manually added"
+    },
+    {
       "id": "rec-2026-12-19t02-00-00-000z-live-music-at-patterson-cellars-hollywood-hill-",
       "title": "Live Music at Patterson Cellars (Hollywood Hill)",
       "category": "music",
@@ -3084,16 +2980,6 @@
       "url": "https://www.willowslodge.com/events/",
       "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
       "source": "Recurring"
-    },
-    {
-      "id": "winery-Two Vintners-Marilyn & the G-Strings (Woodinville)-2026-12-19T02:00:00.394Z",
-      "title": "Marilyn & the G-Strings (Woodinville)",
-      "category": "music",
-      "start": "2026-12-19T02:00:00.394Z",
-      "location": "Two Vintners, 18576 142nd Avenue Northeast, Woodinville, WA, 98072",
-      "url": "https://www.twovintners.com/all-events-/marilyn-and-the-gstrings-live-music-woodinville",
-      "description": "Join us on Friday evenings in Woodinville for happy hour from 4-8pm and live music from 6-8 pm! Select wines by-the-glass and full bottle purchases will be available. Food will be available for purchase from our in-house chefs or curated local food trucks. Seating is first-come-f",
-      "source": "Two Vintners"
     },
     {
       "id": "winery-Prohibition Cellars-Three Trick Pony-2026-12-19T02:00:00.879Z",
@@ -3763,6 +3649,16 @@
       "source": "425 Cellars"
     },
     {
+      "id": "winery-Tsillan Cellars-WOODINVILLE: Tasting Room Closed-2026-12-24T08:00:00.000Z",
+      "title": "WOODINVILLE: Tasting Room Closed",
+      "category": "food-drink",
+      "start": "2026-12-24T08:00:00.000Z",
+      "location": "",
+      "url": "https://tsillancellars.com/event/woodinville-tasting-room-closed-4/",
+      "description": "Our Woodinville Tasting Room will be closed on Christmas Eve (12/24) And Christmas Day (12/25) Happy Holidays from all of us at Tsillan Cellars!",
+      "source": "Tsillan Cellars"
+    },
+    {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-24T19:00:00.000Z",
       "title": "Von's WA Resident Weekday Lunch: 20% Off Until 2pm",
       "category": "food-drink",
@@ -3792,6 +3688,16 @@
       "url": "https://delillecellars.com/restaurant/",
       "description": "Happy hour specials on drinks and bites all day every Thursday.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Bayernmoor Cellars-Kitchen Closed, Snacks Only!-2026-12-24T20:00:00.000Z",
+      "title": "Kitchen Closed, Snacks Only!",
+      "category": "food-drink",
+      "start": "2026-12-24T20:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/thanskgiving-closed-817-180-729-955/",
+      "description": "We will be open to pour wine and help you select that perfect bottle for Christmas. Our kitchen will be closed and we will be serving an assortment of snacks.",
+      "source": "Bayernmoor Cellars"
     },
     {
       "id": "winery-Prohibition Cellars-Holiday Closures-2026-12-24T20:00:00.170Z",
@@ -3872,6 +3778,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Bayernmoor Cellars-Christmas Day – Closed!-2026-12-25T20:00:00.000Z",
+      "title": "Christmas Day – Closed!",
+      "category": "community",
+      "start": "2026-12-25T20:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/thanskgiving-closed-467-184/",
+      "description": "We will be closed today to celebrate the holiday. See you soon!",
+      "source": "Bayernmoor Cellars"
     },
     {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-25T21:00:00.000Z",
@@ -4437,14 +4353,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-“No Fee” Bingo Nights at Woodin Creek-2026-12-30T01:00:00.000Z",
-      "title": "“No Fee” Bingo Nights at Woodin Creek",
-      "category": "community",
+      "id": "10002982-1798563600-1798570800@www.alexandrianicolecellars.com",
+      "title": "\"No Fee\" Music Bingo at Woodin Creek",
+      "category": "music",
       "start": "2026-12-30T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
-      "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2026-12-29/",
-      "description": "@ Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or n",
-      "source": "Alexandria Nicole Cellars"
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
+      "url": "https://www.alexandrianicolecellars.com/event/no-fee-music-bingo-at-woodin-creek/2026-12-29/",
+      "description": "Join us every month on the LAST Tuesday for No Fee Music Bingo Night at our Woodin Creek Tasting Rooms. Enjoy a laid-back night of wine, laughs, and sing-along moments as you play your way through your favorite tunes. It’s part bingo, part dance party, and all-around a great excu",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Bingo Night at Alexandria Nicole Cellars-2026-12-30T01:00:00.000Z",
@@ -4631,6 +4547,16 @@
       "source": "Jackson House"
     },
     {
+      "id": "winery-Bayernmoor Cellars-Kitchen Closed, Snacks Only!-2026-12-31T20:00:00.000Z",
+      "title": "Kitchen Closed, Snacks Only!",
+      "category": "food-drink",
+      "start": "2026-12-31T20:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/thanskgiving-closed-817-180-729-191/",
+      "description": "We will be open to pour wine and help you select that perfect bottle for New Years! Our kitchen will be closed and we will be serving an assortment of snacks.",
+      "source": "Bayernmoor Cellars"
+    },
+    {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-31T21:00:00.000Z",
       "title": "Wine Blending Experience at The SOMM",
       "category": "food-drink",
@@ -4720,6 +4646,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Bayernmoor Cellars-New Years Day – Closed!-2027-01-01T20:00:00.000Z",
+      "title": "New Years Day – Closed!",
+      "category": "community",
+      "start": "2027-01-01T20:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/thanskgiving-closed-467-184-951/",
+      "description": "We will be closed today to celebrate the holiday. See you soon!",
+      "source": "Bayernmoor Cellars"
     },
     {
       "id": "rec-2027-01-01t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
@@ -7386,6 +7322,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Alexandria Nicole Cellars-Bunco Nights (No Fee)-2027-02-23T01:00:00.000Z",
+      "title": "Bunco Nights (No Fee)",
+      "category": "community",
+      "start": "2027-02-23T01:00:00.000Z",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "url": "https://www.alexandrianicolecellars.com/event/bunco-nights-no-fee/2027-02-22/",
+      "description": "@ Ready to roll? Join us every Monday for a lively evening of Bunco, bold pours, and just the right amount of friendly competition. Whether you’re a seasoned dice-shaker or have no idea what “Bunco!” even means yet, you’re in the right place. We’ll teach you everything you need t",
+      "source": "Alexandria Nicole Cellars"
+    },
+    {
       "id": "rec-2027-02-23t02-00-00-000z-live-music-at-bin-47-the-somm-",
       "title": "Live Music at Bin 47 (The SOMM)",
       "category": "music",
@@ -7395,6 +7341,16 @@
       "url": "https://thesomm.com/happenings",
       "description": "Live music in Bin 47 every Monday and Tuesday evening, 6-9pm. The Shed has music Friday and Saturday.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Alexandria Nicole Cellars-Taco Tuesdays @ Woodin Creek-2027-02-23T20:00:00.000Z",
+      "title": "Taco Tuesdays @ Woodin Creek",
+      "category": "food-drink",
+      "start": "2027-02-23T20:00:00.000Z",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "url": "https://www.alexandrianicolecellars.com/event/taco-tuesdays-woodin-creek/2027-02-23/",
+      "description": "@ Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will al",
+      "source": "Alexandria Nicole Cellars"
     },
     {
       "id": "rec-2027-02-23t20-00-00-000z-wine-down-with-your-hound-tuesday-dog-days-at-from-the-sky-down",
@@ -7417,6 +7373,16 @@
       "url": "https://delillecellars.com/restaurant/",
       "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Alexandria Nicole Cellars-“No Fee” Bingo Nights at Woodin Creek-2027-02-24T01:00:00.000Z",
+      "title": "“No Fee” Bingo Nights at Woodin Creek",
+      "category": "community",
+      "start": "2027-02-24T01:00:00.000Z",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2027-02-23/",
+      "description": "@ Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or n",
+      "source": "Alexandria Nicole Cellars"
     },
     {
       "id": "rec-2027-02-24t02-00-00-000z-live-music-at-bin-47-the-somm-",
@@ -7656,6 +7622,28 @@
       "location": "Obelisco Estate, Apple Farm Village Tasting Room, 14525 148th Ave NE, Suite 121, Woodinville, WA 98072",
       "url": "https://obelisco.com/events-dinners/",
       "description": "Live music every Friday and Saturday evening, 7-9pm, at the Apple Farm Village tasting room. 21+. Reservations recommended on weekends.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-02-28t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
+      "title": "Happy Hour at The Restaurant at DeLille",
+      "category": "food-drink",
+      "start": "2027-02-28T22:30:00.000Z",
+      "end": "2027-03-01T01:00:00.000Z",
+      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
+      "url": "https://delillecellars.com/restaurant/",
+      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-01t01-00-00-000z-industry-night-at-flatstick-pub",
+      "title": "Industry Night at Flatstick Pub",
+      "category": "food-drink",
+      "start": "2027-03-01T01:00:00.000Z",
+      "timeTBA": true,
+      "location": "Flatstick Pub, 13205 NE 175th St, Woodinville, WA 98072",
+      "url": "https://flatstickpub.com/woodinville/",
+      "description": "Sunday Industry Night. Flatstick hasn't posted the Woodinville hours or specials online; the pub is open Sundays 11am-11pm. Call (425) 414-6151 to confirm.",
       "source": "Recurring"
     },
     {
