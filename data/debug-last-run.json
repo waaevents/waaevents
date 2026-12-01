@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-29T21:02:45.895Z",
+  "ranAt": "2026-12-01T03:21:56.785Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
@@ -19,15 +19,15 @@
       "feed": "425 Cellars",
       "url": "https://425cellars.com/?post_type=tribe_events&ical=1&eventDisplay=list",
       "ok": true,
-      "rawCount": 16,
-      "addedCount": 16
+      "rawCount": 15,
+      "addedCount": 15
     },
     {
       "feed": "Alexandria Nicole Cellars (Woodin Creek)",
       "url": "https://www.alexandrianicolecellars.com/events/list/?ical=1",
       "ok": true,
-      "rawCount": 15,
-      "addedCount": 1
+      "rawCount": 12,
+      "addedCount": 5
     },
     {
       "feed": "Evergreen Family Wines",
@@ -43,7 +43,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 46,
+      "count": 48,
       "eventPage": "https://www.alexandrianicolecellars.com/"
     },
     {
@@ -86,7 +86,7 @@
       "status": "ok",
       "strategy": "jsonld",
       "platform": "wordpress",
-      "count": 1,
+      "count": 8,
       "eventPage": "https://bayernmoor.com/events"
     },
     {
@@ -214,8 +214,11 @@
     },
     {
       "winery": "Evergreen Family Wines",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "ok",
+      "strategy": "jsonld",
+      "platform": "wordpress",
+      "count": 3,
+      "eventPage": "https://evergreenfamilywines.com/events"
     },
     {
       "winery": "Fidélitas",
@@ -403,7 +406,7 @@
       "status": "ok",
       "strategy": "squarespace",
       "platform": "squarespace",
-      "count": 3,
+      "count": 2,
       "eventPage": "https://www.pattersoncellars.com/events"
     },
     {
@@ -494,7 +497,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 11,
+      "count": 10,
       "eventPage": "https://www.synnecellars.com/our-tasting-room"
     },
     {
@@ -537,16 +540,16 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 16,
+      "count": 19,
       "eventPage": "https://tsillancellars.com/"
     },
     {
       "winery": "Two Vintners",
       "status": "ok",
-      "strategy": "squarespace",
+      "strategy": "jsonld",
       "platform": "squarespace",
-      "count": 3,
-      "eventPage": "https://www.twovintners.com/all-events-?tag=TWO+FUNK+FRIDAY"
+      "count": 1,
+      "eventPage": "https://www.twovintners.com/all-events-/under-the-puddle-live-music-woodinville"
     },
     {
       "winery": "Vaunt Modern Gallery",
@@ -558,7 +561,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 10,
+      "count": 9,
       "eventPage": "https://www.myvillagewines.com/"
     },
     {
