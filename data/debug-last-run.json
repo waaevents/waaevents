@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-01T03:21:56.785Z",
+  "ranAt": "2026-12-02T11:27:19.542Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
@@ -43,7 +43,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 48,
+      "count": 47,
       "eventPage": "https://www.alexandrianicolecellars.com/"
     },
     {
@@ -91,8 +91,11 @@
     },
     {
       "winery": "Beaumont Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "ok",
+      "strategy": "squarespace",
+      "platform": "squarespace",
+      "count": 11,
+      "eventPage": "https://www.beaumontcellars.com/events-calendar"
     },
     {
       "winery": "Black Raven Brewing",
@@ -214,11 +217,8 @@
     },
     {
       "winery": "Evergreen Family Wines",
-      "status": "ok",
-      "strategy": "jsonld",
-      "platform": "wordpress",
-      "count": 3,
-      "eventPage": "https://evergreenfamilywines.com/events"
+      "status": "site-unreachable",
+      "error": "HTTP 403"
     },
     {
       "winery": "Fidélitas",
@@ -553,8 +553,8 @@
     },
     {
       "winery": "Vaunt Modern Gallery",
-      "status": "no-events-found",
-      "platform": "other"
+      "status": "site-unreachable",
+      "error": "HTTP 403"
     },
     {
       "winery": "Village Wines",
@@ -584,13 +584,19 @@
     },
     {
       "winery": "Watts Brewing Company",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "ok",
+      "strategy": "squarespace",
+      "platform": "squarespace",
+      "count": 11,
+      "eventPage": "https://wattsbrewingcompany.com/events"
     },
     {
       "winery": "Wilridge Pie & Wine Bar",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "ok",
+      "strategy": "tribe",
+      "platform": "wordpress",
+      "count": 4,
+      "eventPage": "https://www.wilridgewinery.com/wilridge-pie-wine-bar/"
     },
     {
       "winery": "Winsome Ciderworks",
