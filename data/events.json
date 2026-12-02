@@ -1,173 +1,8 @@
 {
-  "updatedAt": "2026-12-01T03:21:57.068Z",
+  "updatedAt": "2026-12-02T11:27:19.816Z",
   "windowDays": 90,
-  "count": 732,
+  "count": 747,
   "events": [
-    {
-      "id": "rec-2026-11-30t19-00-00-000z-happy-hour-monday-at-patterson-cellars-hollywood-hill-",
-      "title": "Happy Hour Monday at Patterson Cellars (Hollywood Hill)",
-      "category": "food-drink",
-      "start": "2026-11-30T19:00:00.000Z",
-      "end": "2026-12-01T04:00:00.000Z",
-      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA 98072",
-      "url": "https://www.pattersoncellars.com/hollywood-hill-wine-tasting-room",
-      "description": "$8 glass pours and $10 local cheese or meat plates during regular business hours.",
-      "source": "Recurring"
-    },
-    {
-      "id": "rec-2026-12-01t02-00-00-000z-live-music-at-bin-47-the-somm-",
-      "title": "Live Music at Bin 47 (The SOMM)",
-      "category": "music",
-      "start": "2026-12-01T02:00:00.000Z",
-      "end": "2026-12-01T05:00:00.000Z",
-      "location": "Bin 47 at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "Live music in Bin 47 every Monday and Tuesday evening, 6-9pm. The Shed has music Friday and Saturday.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-01T19:00:00.000Z",
-      "title": "Von's WA Resident Weekday Lunch: 20% Off Until 2pm",
-      "category": "food-drink",
-      "start": "2026-12-01T19:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "10002498-1796126400-1796151600@www.alexandrianicolecellars.com",
-      "title": "Taco Tuesdays @ Woodin Creek",
-      "category": "community",
-      "start": "2026-12-01T20:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
-      "url": "https://www.alexandrianicolecellars.com/event/taco-tuesdays-woodin-creek/2026-12-01/",
-      "description": "Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will also",
-      "source": "Alexandria Nicole Cellars (Woodin Creek)"
-    },
-    {
-      "id": "manual-Tuesday ReWined at EFESTĒ-2026-12-01T20:00:00.000Z",
-      "title": "Tuesday ReWined at EFESTĒ",
-      "category": "food-drink",
-      "start": "2026-12-01T20:00:00.000Z",
-      "location": "EFESTĒ Woodinville, 19730 144th Ave NE, Woodinville, WA 98072",
-      "url": "https://efeste.com/pages/event-calendar",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-12-01t20-00-00-000z-wine-down-with-your-hound-tuesday-dog-days-at-from-the-sky-down",
-      "title": "Wine Down With Your Hound: Tuesday Dog Days at From The Sky Down",
-      "category": "community",
-      "start": "2026-12-01T20:00:00.000Z",
-      "end": "2026-12-02T03:00:00.000Z",
-      "location": "Matthews Winery & From The Sky Down, 16116 140th Pl NE, Woodinville, WA 98072",
-      "url": "https://fromtheskydown.com/events",
-      "description": "Bring your pup (on a leash) and enjoy a glass of wine on the lawn. Happy hour pricing on glasses and bottles if you bring your dog, all day Tuesdays.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-12-01T21:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-12-01T21:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-12-01T22:00:00.000Z",
-      "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
-      "category": "food-drink",
-      "start": "2026-12-01T22:00:00.000Z",
-      "location": "Von's 1000 Spirits, 15029 Woodinville-Redmond Rd NE Ste 100, Woodinville, WA 98072",
-      "url": "https://vons1000spirits.com/location/woodinville/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-12-01t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
-      "title": "Happy Hour at The Restaurant at DeLille",
-      "category": "food-drink",
-      "start": "2026-12-01T22:30:00.000Z",
-      "end": "2026-12-02T01:00:00.000Z",
-      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
-      "url": "https://delillecellars.com/restaurant/",
-      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Wine Blending Experience at The SOMM-2026-12-02T00:00:00.000Z",
-      "title": "Wine Blending Experience at The SOMM",
-      "category": "food-drink",
-      "start": "2026-12-02T00:00:00.000Z",
-      "location": "The Blending Room at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Taco Tuesday at Woodin Creek Kitchen & Tap-2026-12-02T00:00:00.000Z",
-      "title": "Taco Tuesday at Woodin Creek Kitchen & Tap",
-      "category": "food-drink",
-      "start": "2026-12-02T00:00:00.000Z",
-      "location": "Woodin Creek Kitchen & Tap, 13550 NE Village Square Dr Unit #1010, Woodinville, WA 98072",
-      "url": "https://www.woodincreekkitchen.com/",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "10001744-1796144400-1796151600@www.alexandrianicolecellars.com",
-      "title": "\"No Fee\" Bingo Nights at Woodin Creek",
-      "category": "community",
-      "start": "2026-12-02T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
-      "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2026-12-01/",
-      "description": "Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or new",
-      "source": "Alexandria Nicole Cellars (Woodin Creek)"
-    },
-    {
-      "id": "manual-Bingo Night at Alexandria Nicole Cellars-2026-12-02T01:00:00.000Z",
-      "title": "Bingo Night at Alexandria Nicole Cellars",
-      "category": "food-drink",
-      "start": "2026-12-02T01:00:00.000Z",
-      "location": "Alexandria Nicole Cellars, 17140 135th Ave NE Bldg 2D Ste 1010, Woodinville, WA 98072",
-      "url": "https://www.exploretock.com/alexandria-nicole-cellars-woodin-creek",
-      "description": "Weekly Tuesday bingo, 5-7pm. No fee, with wine and prizes.",
-      "source": "Manually added"
-    },
-    {
-      "id": "manual-Live Music at Bin 47-2026-12-02T02:00:00.000Z",
-      "title": "Live Music at Bin 47",
-      "category": "music",
-      "start": "2026-12-02T02:00:00.000Z",
-      "location": "Bin 47 at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
-      "url": "https://thesomm.com/happenings",
-      "description": "",
-      "source": "Manually added"
-    },
-    {
-      "id": "rec-2026-12-02t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
-      "title": "Live Music at Fireside Lounge (Willows Lodge)",
-      "category": "music",
-      "start": "2026-12-02T02:00:00.000Z",
-      "end": "2026-12-02T04:30:00.000Z",
-      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
-      "url": "https://www.willowslodge.com/events/",
-      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
-      "source": "Recurring"
-    },
-    {
-      "id": "manual-Beat the Geek Trivia at Woodin Creek Kitchen & Tap (Taco Tuesday)-2026-12-02T04:00:00.000Z",
-      "title": "Beat the Geek Trivia at Woodin Creek Kitchen & Tap (Taco Tuesday)",
-      "category": "food-drink",
-      "start": "2026-12-02T04:00:00.000Z",
-      "location": "Woodin Creek Kitchen & Tap, 13550 NE Village Square Dr Unit #1010, Woodinville, WA 98072",
-      "url": "https://www.woodincreekkitchen.com/",
-      "description": "",
-      "source": "Manually added"
-    },
     {
       "id": "manual-Von's WA Resident Weekday Lunch: 20% Off Until 2pm-2026-12-02T19:00:00.000Z",
       "title": "Von's WA Resident Weekday Lunch: 20% Off Until 2pm",
@@ -394,16 +229,6 @@
       "source": "425 Cellars"
     },
     {
-      "id": "winery-Evergreen Family Wines-Knotty Thursdays | Woodinville-2026-12-04T01:30:00.000Z",
-      "title": "Knotty Thursdays | Woodinville",
-      "category": "food-drink",
-      "start": "2026-12-04T01:30:00.000Z",
-      "location": "Woodinville Tasting Room, 14450 Redmond-Woodinville Rd NE, Woodinville, WA",
-      "url": "https://evergreenfamilywines.com/event/knotty-thursdays-woodinville/2026-12-03/",
-      "description": "<p>Get a little knotty with us every second Thursday of the month! Bring your knitting, crochet, or current crafty project and settle in for a relaxed evening of wine, creativity, and good company. Knotty Thursday is all about making something with your hands, enjoying a gr",
-      "source": "Evergreen Family Wines"
-    },
-    {
       "id": "manual-The Summit: 16-Course Chef's Counter Dinner-2026-12-04T01:30:00.000Z",
       "title": "The Summit: 16-Course Chef's Counter Dinner",
       "category": "food-drink",
@@ -456,6 +281,26 @@
       "source": "Patterson Cellars"
     },
     {
+      "id": "winery-Wilridge Pie & Wine Bar-Sip & Script – Sold Out!-2026-12-04T02:30:00.000Z",
+      "title": "Sip & Script – Sold Out!",
+      "category": "art",
+      "start": "2026-12-04T02:30:00.000Z",
+      "location": "Wilridge Pie Wine Bar, 19255 Woodinville Snohomish Rd #2, Woodinvile",
+      "url": "https://www.wilridgewinery.com/event/sip-script-sold-out/",
+      "description": "Join Sip & Script at Wilridge Pie Wine Bar in Woodinville for a festive, beginner-friendly workshop exploring modern calligraphy and holiday ornament lettering. This hands-on workshop offers a wonderful opportunity to discover the art of calligraphy while enjoying the welcoming a",
+      "source": "Wilridge Pie & Wine Bar"
+    },
+    {
+      "id": "winery-Beaumont Cellars-Beat the Geek Trivia in Woodinville-2026-12-04T02:45:00.436Z",
+      "title": "Beat the Geek Trivia in Woodinville",
+      "category": "community",
+      "start": "2026-12-04T02:45:00.436Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/3/beat-the-geek-trivia-in-woodinville",
+      "description": "Join us for the best trivia in town. Trivia is free but minimum glass/bottle purchase required. We can sell out quickly, so for reservations please email Beth at bethod@beaumontcellars.com or, for day-of reservations, call us after 4pm at 425-482-6349.",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Trivia Night at Northwest Spirits-2026-12-04T03:00:00.000Z",
       "title": "Trivia Night at Northwest Spirits",
       "category": "food-drink",
@@ -464,6 +309,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Boots & Brews Line Dancing-2026-12-04T03:00:00.510Z",
+      "title": "Boots & Brews Line Dancing",
+      "category": "food-drink",
+      "start": "2026-12-04T03:00:00.510Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/yh5n6dd5p72d6na-2f6st-ykz8n-2hmwt-2hel3-3m3hy-k3n7n-y6trx",
+      "description": "Join us for line dancing classes at the brewery! We’re welcoming Wildflower Dance Co to lead line dancing every Thursday evening. Learn new dances each week and practice the favorites from weeks before. All ages and skill levels welcome $10 per class at the door",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-04T08:00:00.000Z",
@@ -557,6 +412,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Beaumont Cellars-Sip & Shop at the Junction in Woodinville-2026-12-05T00:00:00.514Z",
+      "title": "Sip & Shop at the Junction in Woodinville",
+      "category": "art",
+      "start": "2026-12-05T00:00:00.514Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/4/sip-amp-shop-at-the-junction-in-woodinville",
+      "description": "Join seven Junction tasting rooms for a holiday Sip & Shop Event! Purchase a $25 ticket in advance and enjoy a complementary single tasting at each tasting room plus the opportunity to shop with local artists and craftspeople - get your holiday shopping done in one place! Tickets",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Friday Night Music at Chateau Ste. Michelle-2026-12-05T01:00:00.000Z",
       "title": "Friday Night Music at Chateau Ste. Michelle",
       "category": "music",
@@ -575,6 +440,16 @@
       "url": "https://www.exploretock.com/studio1886",
       "description": "5-8pm",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Field Trials: McKenzie IPA Release-2026-12-05T01:00:00.330Z",
+      "title": "Field Trials: McKenzie IPA Release",
+      "category": "food-drink",
+      "start": "2026-12-05T01:00:00.330Z",
+      "location": "Watts Brewing Company, 15510 Woodinville-Redmond Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2026/12/4/field-trials-mckenzie-ipa-release",
+      "description": "Join us Friday 12/4 for the release of Field Trials: McKenzie IPA! This experimental 4.7% ABV IPA show cases the brand new McKenzie hops.",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "winery-Synne Cellars-Sip, Slow Down & Stay Awhile | Live Acoustic Music at Synne with Robbie Egelstad-2026-12-05T01:30:00.000Z",
@@ -802,16 +677,6 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Evergreen Family Wines-Live Music by King Dre | Woodinville-2026-12-05T22:00:00.000Z",
-      "title": "Live Music by King Dre | Woodinville",
-      "category": "music",
-      "start": "2026-12-05T22:00:00.000Z",
-      "location": "Woodinville Tasting Room, 14450 Redmond-Woodinville Rd NE, Woodinville, WA",
-      "url": "https://evergreenfamilywines.com/event/live-music-by-king-dre-woodinville-5/2026-12-05/",
-      "description": "<p>Live music by King Dre in Woodinville! Enjoy live music, premium WA Wine, and great ambiance.</p>\\n",
-      "source": "Evergreen Family Wines"
-    },
-    {
       "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-12-05T22:00:00.000Z",
       "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
       "category": "food-drink",
@@ -938,6 +803,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Watts Brewing Company-Private Party-2026-12-06T03:00:00.970Z",
+      "title": "Private Party",
+      "category": "food-drink",
+      "start": "2026-12-06T03:00:00.970Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2026/12/5/private-party",
+      "description": "Brewery area and beer garden reserved for private party.",
+      "source": "Watts Brewing Company"
+    },
+    {
       "id": "winery-Alexandria Nicole Cellars-Social Sundays: New Connections-2026-12-06T08:00:00.000Z",
       "title": "Social Sundays: New Connections",
       "category": "food-drink",
@@ -946,16 +821,6 @@
       "url": "https://www.alexandrianicolecellars.com/event/social-sundays-new-connections/2026-12-06/",
       "description": "@ Come Curious. Leave Connected Social Sundays is your invitation to show up solo and leave with new connections. Designed with singles in mind, this is a relaxed, welcoming space to meet new people, spark real conversations, and enjoy a glass of wine without the pressure of a fo",
       "source": "Alexandria Nicole Cellars"
-    },
-    {
-      "id": "winery-Evergreen Family Wines-Sip Back Sundays | All Locations-2026-12-06T20:00:00.000Z",
-      "title": "Sip Back Sundays | All Locations",
-      "category": "food-drink",
-      "start": "2026-12-06T20:00:00.000Z",
-      "location": "",
-      "url": "https://evergreenfamilywines.com/event/sip-back-sundays/2026-12-06/",
-      "description": "<p>Sundays deserves a little treat. Join us for Sip Back Sundays Happy Hour and enjoy special pricing on wines by the glass in a cozy, relaxed atmosphere. Grab a friend and let us pour you something delicious.</p>\\n",
-      "source": "Evergreen Family Wines"
     },
     {
       "id": "manual-Annual Sparkman x Delille Winter Market-2026-12-06T20:00:00.000Z",
@@ -976,6 +841,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Run or Wine 5K-2026-12-06T20:00:00.072Z",
+      "title": "Run or Wine 5K",
+      "category": "food-drink",
+      "start": "2026-12-06T20:00:00.072Z",
+      "location": "Watts Brewing Company, 15510 Woodinville-Redmond Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2026/9/27/ru-or-wine-5k-azjdj",
+      "description": "Whether you’re racing for a personal best or earning your beer, this event is for you! Join us for the Run or Wine 5K & 10K, a fun and scenic race that blends fitness, fresh air, and a well-earned pour at the end.",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "winery-LaShellé Wines-NOIR JOY-2026-12-06T20:00:00.395Z",
@@ -1068,6 +943,16 @@
       "url": "https://delillecellars.com/restaurant/",
       "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
       "source": "Recurring"
+    },
+    {
+      "id": "winery-Wilridge Pie & Wine Bar-Heather’s Hats at Pie Wine Bar-2026-12-06T23:00:00.000Z",
+      "title": "Heather’s Hats at Pie Wine Bar",
+      "category": "music",
+      "start": "2026-12-06T23:00:00.000Z",
+      "location": "Wilridge Pie Wine Bar, 19255 Woodinville Snohomish Rd #2, Woodinvile",
+      "url": "https://www.wilridgewinery.com/event/heathers-hats-at-pie-wine-bar/",
+      "description": "Get creative this holiday season at Wilridge Pie Wine Bar in Woodinville! Join Heather’s Hats for a hands-on workshop where you’ll create your own custom hat. Personalize your creation with bands, lace, leather, feathers and more, with unlimited accessories included. Sunday, Dece",
+      "source": "Wilridge Pie & Wine Bar"
     },
     {
       "id": "manual-Josiah Bogle at From The Sky Down-2026-12-06T23:00:00.000Z",
@@ -1284,14 +1169,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-Taco Tuesdays @ Woodin Creek-2026-12-08T20:00:00.000Z",
+      "id": "10002499-1796731200-1796756400@www.alexandrianicolecellars.com",
       "title": "Taco Tuesdays @ Woodin Creek",
-      "category": "food-drink",
+      "category": "community",
       "start": "2026-12-08T20:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
       "url": "https://www.alexandrianicolecellars.com/event/taco-tuesdays-woodin-creek/2026-12-08/",
-      "description": "@ Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will al",
-      "source": "Alexandria Nicole Cellars"
+      "description": "Tuesdays just got a whole lot tastier at Woodin Creek. Join us each week for Taco Tuesday, where the tacos keep changing and the wine keeps flowing. Every week features a different taco creation, from classic street-style favorites to fun, flavor-packed twists. Our team will also",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Tuesday ReWined at EFESTĒ-2026-12-08T20:00:00.000Z",
@@ -1366,14 +1251,14 @@
       "source": "Manually added"
     },
     {
-      "id": "winery-Alexandria Nicole Cellars-“No Fee” Bingo Nights at Woodin Creek-2026-12-09T01:00:00.000Z",
-      "title": "“No Fee” Bingo Nights at Woodin Creek",
+      "id": "10001745-1796749200-1796756400@www.alexandrianicolecellars.com",
+      "title": "\"No Fee\" Bingo Nights at Woodin Creek",
       "category": "community",
       "start": "2026-12-09T01:00:00.000Z",
-      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville, 98072",
       "url": "https://www.alexandrianicolecellars.com/event/no-fee-bingo-nights-at-woodin-creek/2026-12-08/",
-      "description": "@ Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or n",
-      "source": "Alexandria Nicole Cellars"
+      "description": "Join us every Tuesday for No Fee Bingo Nights! Enjoy an evening of fun, laughter, and prizes at our Woodin Creek location! Sip on your favorite wines while taking part in the friendly competition of bingo in a relaxed, welcoming atmosphere. Whether you’re a seasoned player or new",
+      "source": "Alexandria Nicole Cellars (Woodin Creek)"
     },
     {
       "id": "manual-Bingo Night at Alexandria Nicole Cellars-2026-12-09T01:00:00.000Z",
@@ -1496,6 +1381,26 @@
       "url": "https://thesomm.com/happenings",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Beaumont Cellars-Wreath Making class with Kim of Farmhouse Box and Bloom-2026-12-10T01:30:00.807Z",
+      "title": "Wreath Making class with Kim of Farmhouse Box and Bloom",
+      "category": "art",
+      "start": "2026-12-10T01:30:00.807Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/9/wreath-making-class-with-kim-of-farmhouse-box-and-bloom",
+      "description": "Visit https://farmhouseboxandbloom.com/floral-design-classes to book your space in this fabulous class and take home a fresh Holiday Wreath that you created your self!!",
+      "source": "Beaumont Cellars"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Cascade Cornhole-2026-12-10T01:30:00.915Z",
+      "title": "Cascade Cornhole",
+      "category": "food-drink",
+      "start": "2026-12-10T01:30:00.915Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2025/6/18/cornhole-m46b6-5g62c-aecnl-tnx2c-yz5nn-mayy7-47ncb-r7rpe-cmkxa-k7dnb-88jry-28xxx-zbnww-k5j47-2yct9-bglbl-z6xwn",
+      "description": "Weekly tournaments All skill levels welcome No partner necessary, come by yourself, bring your friends Download the Scoreholio app and create a profile to pre-register and find tournaments Typically 6 games guaranteed. Entry fee varies. 5:30 start time, check in & warmups 5:00 An",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "10000448-1796839200-1796848200@425cellars.com",
@@ -1701,6 +1606,16 @@
       "source": "Prohibition Cellars"
     },
     {
+      "id": "winery-Beaumont Cellars-Beat the Geek Trivia in Woodinville-2026-12-11T02:45:00.079Z",
+      "title": "Beat the Geek Trivia in Woodinville",
+      "category": "community",
+      "start": "2026-12-11T02:45:00.079Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/10/beat-the-geek-trivia-in-woodinville",
+      "description": "Join us for the best trivia in town. Trivia is free but minimum glass/bottle purchase required. We can sell out quickly, so for reservations please email Beth at bethod@beaumontcellars.com or, for day-of reservations, call us after 4pm at 425-482-6349.",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Trivia Night at Northwest Spirits-2026-12-11T03:00:00.000Z",
       "title": "Trivia Night at Northwest Spirits",
       "category": "food-drink",
@@ -1709,6 +1624,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Boots & Brews Line Dancing-2026-12-11T03:00:00.435Z",
+      "title": "Boots & Brews Line Dancing",
+      "category": "food-drink",
+      "start": "2026-12-11T03:00:00.435Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/yh5n6dd5p72d6na-2f6st-ykz8n-2hmwt-2hel3-3m3hy-k3n7n-y6trx-gcenc",
+      "description": "Join us for line dancing classes at the brewery! We’re welcoming Wildflower Dance Co to lead line dancing every Thursday evening. Learn new dances each week and practice the favorites from weeks before. All ages and skill levels welcome $10 per class at the door",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-11T08:00:00.000Z",
@@ -1790,6 +1715,16 @@
       "url": "https://bayernmoor.com/tasting-room/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Beaumont Cellars-Woodinville Closed for a Private Event-2026-12-12T00:00:00.587Z",
+      "title": "Woodinville Closed for a Private Event",
+      "category": "community",
+      "start": "2026-12-12T00:00:00.587Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/11/woodinville-closed-for-a-private-event",
+      "description": "",
+      "source": "Beaumont Cellars"
     },
     {
       "id": "winery-Synne Cellars-One Man, Full-Band Sound: George Grissom Makes His Synne Debut-2026-12-12T01:00:00.000Z",
@@ -2028,6 +1963,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Beaumont Cellars-Woodinville Closed at 5pm to host a private event-2026-12-13T01:00:00.865Z",
+      "title": "Woodinville Closed at 5pm to host a private event",
+      "category": "community",
+      "start": "2026-12-13T01:00:00.865Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/12/woodinville-closes-at-5pm-to-host-a-private-event",
+      "description": "",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "winery-Tsillan Cellars-WOODINVILLE: A Very Merry Sherry Muchira Concert-2026-12-13T02:00:00.000Z",
       "title": "WOODINVILLE: A Very Merry Sherry Muchira Concert",
       "category": "music",
@@ -2163,6 +2108,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Watts Brewing Company-Drone Racing-2026-12-13T21:00:00.523Z",
+      "title": "Drone Racing",
+      "category": "food-drink",
+      "start": "2026-12-13T21:00:00.523Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2025/11/23/drone-racing-nfeaf-6znjd",
+      "description": "Come check out FPV Racing Seattle's drone racing league, Sundays in the brewery! These talented pilots zip their remote controlled \"Tiny Whoop\" drones through a course that winds around the brewing equipment. A tiny camera mounted to the top of the drone captures a first person v",
+      "source": "Watts Brewing Company"
+    },
+    {
       "id": "manual-Von's 1000 Spirits Happy Hour (2-6pm)-2026-12-13T22:00:00.000Z",
       "title": "Von's 1000 Spirits Happy Hour (2-6pm)",
       "category": "food-drink",
@@ -2203,6 +2158,16 @@
       "description": "Live music Sundays, 3-6pm, on the farm.",
       "source": "Manually added",
       "end": "2026-12-14T02:00:00.000Z"
+    },
+    {
+      "id": "winery-Wilridge Pie & Wine Bar-Sip & Shop with Wilridge!-2026-12-14T00:00:00.000Z",
+      "title": "Sip & Shop with Wilridge!",
+      "category": "food-drink",
+      "start": "2026-12-14T00:00:00.000Z",
+      "location": "Wilridge Pie Wine Bar, 19255 Woodinville Snohomish Rd #2, Woodinvile",
+      "url": "https://www.wilridgewinery.com/event/sip-shop-with-wilridge/",
+      "description": "Sip, shop and give back this holiday season at Wilridge Pie Wine Bar in Woodinville! Discover festive gifts from a variety of vendors while enjoying Wilridge wines and supporting two meaningful causes: women’s shelters and cancer research through the Mary Kay Foundation. Sunday,",
+      "source": "Wilridge Pie & Wine Bar"
     },
     {
       "id": "winery-Synne Cellars-DJingo: Second Sunday Funday at Synne-2026-12-14T00:00:00.000Z",
@@ -2582,6 +2547,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Watts Brewing Company-Private Party-2026-12-17T01:00:00.011Z",
+      "title": "Private Party",
+      "category": "food-drink",
+      "start": "2026-12-17T01:00:00.011Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2026/12/16/private-party",
+      "description": "Brewery area reserved for private party.",
+      "source": "Watts Brewing Company"
+    },
+    {
       "id": "winery-LaShellé Wines-Game Night! Bunko-2026-12-17T01:30:00.291Z",
       "title": "Game Night! Bunko",
       "category": "food-drink",
@@ -2600,6 +2575,16 @@
       "url": "https://bayernmoor.com/events/4th-annual-holiday-trivia-973/",
       "description": "Gather a team to compete in our highly popular 5th annual holiday trivia! Reservations highly recommended, call the tasting room at 425-216-3300 or make one online to secure your spot.",
       "source": "Bayernmoor Cellars"
+    },
+    {
+      "id": "winery-Wilridge Pie & Wine Bar-Kintsugi Workshop with Wilridge-2026-12-17T02:00:00.000Z",
+      "title": "Kintsugi Workshop with Wilridge",
+      "category": "art",
+      "start": "2026-12-17T02:00:00.000Z",
+      "location": "Wilridge Pie Wine Bar, 19255 Woodinville Snohomish Rd #2, Woodinvile",
+      "url": "https://www.wilridgewinery.com/event/kintsugi-workshop-with-wilridge/",
+      "description": "Discover the beauty of imperfection at Wilridge Pie Wine Bar in Woodinville! Join MAKE Apothecary for a hands-on workshop exploring modern Kintsugi, the Japanese art of repairing broken pottery while celebrating and enhancing its imperfections with gold. All materials are provide",
+      "source": "Wilridge Pie & Wine Bar"
     },
     {
       "id": "rec-2026-12-17t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
@@ -2777,6 +2762,16 @@
       "source": "LaShellé Wines"
     },
     {
+      "id": "winery-Beaumont Cellars-Beat the Geek Trivia in Woodinville-2026-12-18T02:45:00.401Z",
+      "title": "Beat the Geek Trivia in Woodinville",
+      "category": "community",
+      "start": "2026-12-18T02:45:00.401Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/17/beat-the-geek-trivia-in-woodinville",
+      "description": "Join us for the best trivia in town. Trivia is free but minimum glass/bottle purchase required. We can sell out quickly, so for reservations please email Beth at bethod@beaumontcellars.com or, for day-of reservations, call us after 4pm at 425-482-6349.",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Trivia Night at Northwest Spirits-2026-12-18T03:00:00.000Z",
       "title": "Trivia Night at Northwest Spirits",
       "category": "food-drink",
@@ -2785,6 +2780,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Boots & Brews Line Dancing-2026-12-18T03:00:00.538Z",
+      "title": "Boots & Brews Line Dancing",
+      "category": "food-drink",
+      "start": "2026-12-18T03:00:00.538Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/yh5n6dd5p72d6na-2f6st-ykz8n-2hmwt-2hel3-3m3hy-k3n7n-y6trx-gcenc-932aa",
+      "description": "Join us for line dancing classes at the brewery! We’re welcoming Wildflower Dance Co to lead line dancing every Thursday evening. Learn new dances each week and practice the favorites from weeks before. All ages and skill levels welcome $10 per class at the door",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "winery-Tsillan Cellars-CHELAN – Fireside Fare-2026-12-18T08:00:00.000Z",
@@ -2866,6 +2871,16 @@
       "url": "https://thesomm.com/happenings",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Beaumont Cellars-Woodinville Closed for a private event-2026-12-19T00:00:00.719Z",
+      "title": "Woodinville Closed for a private event",
+      "category": "community",
+      "start": "2026-12-19T00:00:00.719Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/18/woodinville-closed-for-a-private-event",
+      "description": "",
+      "source": "Beaumont Cellars"
     },
     {
       "id": "manual-Friday Night Music at Chateau Ste. Michelle-2026-12-19T01:00:00.000Z",
@@ -3618,6 +3633,16 @@
       "source": "Manually added"
     },
     {
+      "id": "winery-Watts Brewing Company-Cascade Cornhole-2026-12-24T01:30:00.652Z",
+      "title": "Cascade Cornhole",
+      "category": "food-drink",
+      "start": "2026-12-24T01:30:00.652Z",
+      "location": "Watts Brewing Company, 15510 Redmond - Woodinville Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2025/6/18/cornhole-m46b6-5g62c-aecnl-tnx2c-yz5nn-mayy7-47ncb-r7rpe-cmkxa-k7dnb-88jry-28xxx-zbnww-k5j47-2yct9-bglbl-z6xwn-7dbbl",
+      "description": "Weekly tournaments All skill levels welcome No partner necessary, come by yourself, bring your friends Download the Scoreholio app and create a profile to pre-register and find tournaments Typically 6 games guaranteed. Entry fee varies. 5:30 start time, check in & warmups 5:00 An",
+      "source": "Watts Brewing Company"
+    },
+    {
       "id": "rec-2026-12-24t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
       "title": "Live Music at Fireside Lounge (Willows Lodge)",
       "category": "music",
@@ -3710,6 +3735,16 @@
       "source": "Prohibition Cellars"
     },
     {
+      "id": "winery-Beaumont Cellars-Woodinville and Quincy Closed for Christmas Eve-2026-12-24T20:00:00.666Z",
+      "title": "Woodinville and Quincy Closed for Christmas Eve",
+      "category": "community",
+      "start": "2026-12-24T20:00:00.666Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/24/woodinville-and-quincy-closed-for-christmas-eve",
+      "description": "",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-24T21:00:00.000Z",
       "title": "Wine Blending Experience at The SOMM",
       "category": "food-drink",
@@ -3790,6 +3825,16 @@
       "source": "Bayernmoor Cellars"
     },
     {
+      "id": "winery-Beaumont Cellars-Woodinville and Quincy closed for Christmas Day-2026-12-25T20:00:00.387Z",
+      "title": "Woodinville and Quincy closed for Christmas Day",
+      "category": "community",
+      "start": "2026-12-25T20:00:00.387Z",
+      "location": "",
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/25/woodinville-and-quincy-closed-for-christmas-day",
+      "description": "",
+      "source": "Beaumont Cellars"
+    },
+    {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-25T21:00:00.000Z",
       "title": "Wine Blending Experience at The SOMM",
       "category": "food-drink",
@@ -3808,6 +3853,16 @@
       "url": "https://vons1000spirits.com/location/woodinville/",
       "description": "",
       "source": "Manually added"
+    },
+    {
+      "id": "winery-Watts Brewing Company-Taproom Closed for Christmas-2026-12-25T22:00:00.815Z",
+      "title": "Taproom Closed for Christmas",
+      "category": "food-drink",
+      "start": "2026-12-25T22:00:00.815Z",
+      "location": "Watts Brewing Company, 15510 Woodinville-Redmond Rd NE Ste E110, Woodinville, WA, 98072",
+      "url": "https://wattsbrewingcompany.com/events/2026/12/25/taproom-closed-for-christmas",
+      "description": "Taproom closed for Christmas.",
+      "source": "Watts Brewing Company"
     },
     {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-26T00:00:00.000Z",
@@ -4537,6 +4592,16 @@
       "source": "Recurring"
     },
     {
+      "id": "winery-Bayernmoor Cellars-Kitchen Closed, Snacks Only!-2026-12-31T20:00:00.000Z",
+      "title": "Kitchen Closed, Snacks Only!",
+      "category": "food-drink",
+      "start": "2026-12-31T20:00:00.000Z",
+      "location": "",
+      "url": "https://bayernmoor.com/events/thanskgiving-closed-817-180-729-191/",
+      "description": "We will be open to pour wine and help you select that perfect bottle for New Years! Our kitchen will be closed and we will be serving an assortment of snacks.",
+      "source": "Bayernmoor Cellars"
+    },
+    {
       "id": "winery-Jackson House-New Year's Eve at Jackson House-2026-12-31T20:00:00.000Z",
       "title": "New Year's Eve at Jackson House",
       "category": "food-drink",
@@ -4547,14 +4612,14 @@
       "source": "Jackson House"
     },
     {
-      "id": "winery-Bayernmoor Cellars-Kitchen Closed, Snacks Only!-2026-12-31T20:00:00.000Z",
-      "title": "Kitchen Closed, Snacks Only!",
-      "category": "food-drink",
-      "start": "2026-12-31T20:00:00.000Z",
+      "id": "winery-Beaumont Cellars-Woodinville and Quincy Closed for New Years Eve-2026-12-31T20:00:00.982Z",
+      "title": "Woodinville and Quincy Closed for New Years Eve",
+      "category": "community",
+      "start": "2026-12-31T20:00:00.982Z",
       "location": "",
-      "url": "https://bayernmoor.com/events/thanskgiving-closed-817-180-729-191/",
-      "description": "We will be open to pour wine and help you select that perfect bottle for New Years! Our kitchen will be closed and we will be serving an assortment of snacks.",
-      "source": "Bayernmoor Cellars"
+      "url": "https://www.beaumontcellars.com/events-calendar/2026/12/31/woodinville-and-quincy-closed-for-new-years-eve",
+      "description": "",
+      "source": "Beaumont Cellars"
     },
     {
       "id": "manual-Wine Blending Experience at The SOMM-2026-12-31T21:00:00.000Z",
@@ -7644,6 +7709,93 @@
       "location": "Flatstick Pub, 13205 NE 175th St, Woodinville, WA 98072",
       "url": "https://flatstickpub.com/woodinville/",
       "description": "Sunday Industry Night. Flatstick hasn't posted the Woodinville hours or specials online; the pub is open Sundays 11am-11pm. Call (425) 414-6151 to confirm.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-01t19-00-00-000z-happy-hour-monday-at-patterson-cellars-hollywood-hill-",
+      "title": "Happy Hour Monday at Patterson Cellars (Hollywood Hill)",
+      "category": "food-drink",
+      "start": "2027-03-01T19:00:00.000Z",
+      "end": "2027-03-02T04:00:00.000Z",
+      "location": "Patterson Cellars, 14505 148th Ave NE, Woodinville, WA 98072",
+      "url": "https://www.pattersoncellars.com/hollywood-hill-wine-tasting-room",
+      "description": "$8 glass pours and $10 local cheese or meat plates during regular business hours.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-01t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
+      "title": "Happy Hour at The Restaurant at DeLille",
+      "category": "food-drink",
+      "start": "2027-03-01T22:30:00.000Z",
+      "end": "2027-03-02T01:00:00.000Z",
+      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
+      "url": "https://delillecellars.com/restaurant/",
+      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
+      "source": "Recurring"
+    },
+    {
+      "id": "winery-Alexandria Nicole Cellars-Bunco Nights (No Fee)-2027-03-02T01:00:00.000Z",
+      "title": "Bunco Nights (No Fee)",
+      "category": "community",
+      "start": "2027-03-02T01:00:00.000Z",
+      "location": "Woodin Creek Tasting Room, 17140 135th Ave NE Bldg 2D Ste. 1010, Woodinville",
+      "url": "https://www.alexandrianicolecellars.com/event/bunco-nights-no-fee/2027-03-01/",
+      "description": "@ Ready to roll? Join us every Monday for a lively evening of Bunco, bold pours, and just the right amount of friendly competition. Whether you’re a seasoned dice-shaker or have no idea what “Bunco!” even means yet, you’re in the right place. We’ll teach you everything you need t",
+      "source": "Alexandria Nicole Cellars"
+    },
+    {
+      "id": "rec-2027-03-02t02-00-00-000z-live-music-at-bin-47-the-somm-",
+      "title": "Live Music at Bin 47 (The SOMM)",
+      "category": "music",
+      "start": "2027-03-02T02:00:00.000Z",
+      "end": "2027-03-02T05:00:00.000Z",
+      "location": "Bin 47 at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
+      "url": "https://thesomm.com/happenings",
+      "description": "Live music in Bin 47 every Monday and Tuesday evening, 6-9pm. The Shed has music Friday and Saturday.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-02t20-00-00-000z-wine-down-with-your-hound-tuesday-dog-days-at-from-the-sky-down",
+      "title": "Wine Down With Your Hound: Tuesday Dog Days at From The Sky Down",
+      "category": "community",
+      "start": "2027-03-02T20:00:00.000Z",
+      "end": "2027-03-03T03:00:00.000Z",
+      "location": "Matthews Winery & From The Sky Down, 16116 140th Pl NE, Woodinville, WA 98072",
+      "url": "https://fromtheskydown.com/events",
+      "description": "Bring your pup (on a leash) and enjoy a glass of wine on the lawn. Happy hour pricing on glasses and bottles if you bring your dog, all day Tuesdays.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-02t22-30-00-000z-happy-hour-at-the-restaurant-at-delille",
+      "title": "Happy Hour at The Restaurant at DeLille",
+      "category": "food-drink",
+      "start": "2027-03-02T22:30:00.000Z",
+      "end": "2027-03-03T01:00:00.000Z",
+      "location": "The Restaurant at DeLille, 14300 NE 145th St, Suite 100, Woodinville, WA 98072",
+      "url": "https://delillecellars.com/restaurant/",
+      "description": "Daily happy hour, 2:30-5pm. Wednesdays: $2.50 oysters.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-03t02-00-00-000z-live-music-at-bin-47-the-somm-",
+      "title": "Live Music at Bin 47 (The SOMM)",
+      "category": "music",
+      "start": "2027-03-03T02:00:00.000Z",
+      "end": "2027-03-03T05:00:00.000Z",
+      "location": "Bin 47 at The SOMM Hotel, 14800 NE 144th St, Woodinville, WA 98072",
+      "url": "https://thesomm.com/happenings",
+      "description": "Live music in Bin 47 every Monday and Tuesday evening, 6-9pm. The Shed has music Friday and Saturday.",
+      "source": "Recurring"
+    },
+    {
+      "id": "rec-2027-03-03t02-00-00-000z-live-music-at-fireside-lounge-willows-lodge-",
+      "title": "Live Music at Fireside Lounge (Willows Lodge)",
+      "category": "music",
+      "start": "2027-03-03T02:00:00.000Z",
+      "end": "2027-03-03T04:30:00.000Z",
+      "location": "Fireside Lounge at Willows Lodge, 14580 NE 145th St, Woodinville, WA 98072",
+      "url": "https://www.willowslodge.com/events/",
+      "description": "Live music in the Fireside Lounge Tuesday through Saturday evenings, 6-8:30pm. Happier Hour runs 3-5:30pm. Seating is first-come, first-served.",
       "source": "Recurring"
     },
     {
