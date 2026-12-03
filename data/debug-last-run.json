@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-02T11:27:19.542Z",
+  "ranAt": "2026-12-03T15:25:11.193Z",
   "feedDiagnostics": [
     {
       "feed": "Visit Woodinville",
@@ -19,15 +19,15 @@
       "feed": "425 Cellars",
       "url": "https://425cellars.com/?post_type=tribe_events&ical=1&eventDisplay=list",
       "ok": true,
-      "rawCount": 15,
-      "addedCount": 15
+      "rawCount": 14,
+      "addedCount": 14
     },
     {
       "feed": "Alexandria Nicole Cellars (Woodin Creek)",
       "url": "https://www.alexandrianicolecellars.com/events/list/?ical=1",
-      "ok": true,
-      "rawCount": 12,
-      "addedCount": 5
+      "ok": false,
+      "error": "HTTP 403 Forbidden",
+      "stack": "Error: HTTP 403 Forbidden |     at fetchFeedOnce (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:265:11) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) |     at async fetchFeed (file:///home/runner/work/waaevents/waaevents/scripts/update-events.mjs:243:14)"
     },
     {
       "feed": "Evergreen Family Wines",
@@ -40,11 +40,8 @@
   "wineryReport": [
     {
       "winery": "Alexandria Nicole Cellars",
-      "status": "ok",
-      "strategy": "tribe",
-      "platform": "wordpress",
-      "count": 47,
-      "eventPage": "https://www.alexandrianicolecellars.com/"
+      "status": "site-unreachable",
+      "error": "HTTP 403"
     },
     {
       "winery": "Alluvium Cellars",
@@ -63,8 +60,8 @@
     },
     {
       "winery": "Avennia",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "site-unreachable",
+      "error": "HTTP 403"
     },
     {
       "winery": "Baer Winery",
@@ -91,11 +88,8 @@
     },
     {
       "winery": "Beaumont Cellars",
-      "status": "ok",
-      "strategy": "squarespace",
-      "platform": "squarespace",
-      "count": 11,
-      "eventPage": "https://www.beaumontcellars.com/events-calendar"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Black Raven Brewing",
@@ -114,8 +108,8 @@
     },
     {
       "winery": "Bunnell/Newhouse",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Callan Cellars",
@@ -159,13 +153,13 @@
     },
     {
       "winery": "Covington Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Damsel Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Darby Winery",
@@ -179,8 +173,8 @@
     },
     {
       "winery": "Descendant Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "DiStefano Winery",
@@ -204,8 +198,8 @@
     },
     {
       "winery": "Elentone Winery",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Elk Haven Winery & Rainfire Distillery",
@@ -217,8 +211,8 @@
     },
     {
       "winery": "Evergreen Family Wines",
-      "status": "site-unreachable",
-      "error": "HTTP 403"
+      "status": "no-events-found",
+      "platform": "wordpress"
     },
     {
       "winery": "Fidélitas",
@@ -262,8 +256,8 @@
     },
     {
       "winery": "Genoa Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "This operation was aborted"
     },
     {
       "winery": "Goose Ridge Woodinville Tasting Room",
@@ -287,8 +281,8 @@
     },
     {
       "winery": "J. Bookwalter Tasting Studio",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Jackson House",
@@ -300,8 +294,8 @@
     },
     {
       "winery": "JBell Wine Co.",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "JM Cellars (Bramble Bump)",
@@ -320,21 +314,21 @@
     },
     {
       "winery": "LaShellé Wines",
-      "status": "ok",
-      "strategy": "squarespace",
-      "platform": "squarespace",
-      "count": 14,
-      "eventPage": "https://www.lashellewines.com/calendar"
+      "status": "site-unreachable",
+      "error": "This operation was aborted"
     },
     {
       "winery": "Latta Wines",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Lobo Hills Wine Co.",
-      "status": "site-unreachable",
-      "error": "HTTP 403"
+      "status": "ok",
+      "strategy": "tribe",
+      "platform": "wordpress",
+      "count": 2,
+      "eventPage": "https://lobohills.com/"
     },
     {
       "winery": "Long Shadows Vintners",
@@ -348,8 +342,8 @@
     },
     {
       "winery": "Mark Ryan Winery",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Market Vineyards",
@@ -398,16 +392,13 @@
     },
     {
       "winery": "Page Cellars",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Patterson Cellars",
-      "status": "ok",
-      "strategy": "squarespace",
-      "platform": "squarespace",
-      "count": 2,
-      "eventPage": "https://www.pattersoncellars.com/events"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Pepper Bridge Winery & Amavi Cellars",
@@ -545,29 +536,26 @@
     },
     {
       "winery": "Two Vintners",
-      "status": "ok",
-      "strategy": "jsonld",
-      "platform": "squarespace",
-      "count": 1,
-      "eventPage": "https://www.twovintners.com/all-events-/under-the-puddle-live-music-woodinville"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Vaunt Modern Gallery",
-      "status": "site-unreachable",
-      "error": "HTTP 403"
+      "status": "no-events-found",
+      "platform": "other"
     },
     {
       "winery": "Village Wines",
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 9,
+      "count": 8,
       "eventPage": "https://www.myvillagewines.com/"
     },
     {
       "winery": "W.T. Vintners",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Warehouse Wineries",
@@ -579,7 +567,7 @@
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 2,
+      "count": 4,
       "eventPage": "https://warr-kingwines.com/"
     },
     {
@@ -600,21 +588,21 @@
     },
     {
       "winery": "Winsome Ciderworks",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "This operation was aborted"
     },
     {
       "winery": "Wit Cellars",
       "status": "ok",
       "strategy": "tribe",
       "platform": "wordpress",
-      "count": 2,
+      "count": 1,
       "eventPage": "https://witcellars.com/"
     },
     {
       "winery": "Woodin Creek Kitchen & Tap",
-      "status": "no-events-found",
-      "platform": "squarespace"
+      "status": "site-unreachable",
+      "error": "fetch failed"
     },
     {
       "winery": "Woodinville Whiskey Co.",
@@ -628,8 +616,11 @@
     },
     {
       "winery": "Woodinville Wine Country Events",
-      "status": "no-events-found",
-      "platform": "wordpress"
+      "status": "ok",
+      "strategy": "jsonld",
+      "platform": "wordpress",
+      "count": 1,
+      "eventPage": "https://woodinvillewinecountry.com/event/holiday-girl-dinner-lecole-no-41-woodinville/"
     }
   ]
 }
