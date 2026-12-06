@@ -6,7 +6,17 @@ const DATA_URL = 'data/events.json';
 async function loadEvents() {
   const res = await fetch(DATA_URL, { cache: 'no-store' });
   if (!res.ok) throw new Error(`Failed to load events (${res.status})`);
-  return res.json();
+  const data = await res.json();
+  // Past events never show, even if the daily refresh is a day or two behind:
+  // an event is over once its end time has passed (or 3 hours after it starts when no end is listed).
+  // A run with a "through" date (a play's season) stays listed until that day ends.
+  const now = Date.now();
+  data.events = (data.events || []).filter((ev) => {
+    if (ev.through && new Date(`${ev.through}T23:59:59-08:00`).getTime() >= now) return true;
+    const over = ev.end ? new Date(ev.end).getTime() : new Date(ev.start).getTime() + 3 * 60 * 60 * 1000;
+    return over >= now;
+  });
+  return data;
 }
 
 const WOODINVILLE_TZ = 'America/Los_Angeles';

@@ -8,6 +8,7 @@
 
 import { fuzzyDedupe } from './dedupe.mjs';
 import { applyHidden } from './hidden.mjs';
+import { applyCategoryOverrides } from './overrides.mjs';
 import { expandRecurring } from './recurring.mjs';
 import ical from 'node-ical';
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
@@ -494,6 +495,15 @@ async function main() {
   } catch (err) {
     console.warn('Recurring events skipped:', err.message);
   }
+  // Re-file mis-categorized events (data/category-overrides.json).
+  try {
+    const ov = JSON.parse(await readFile('data/category-overrides.json', 'utf8'));
+    const n = applyCategoryOverrides(events, ov.rules || []);
+    if (n) console.log(`Category overrides applied to ${n} event(s).`);
+  } catch (err) {
+    console.warn('Category overrides skipped:', err.message);
+  }
+
   // Drop events listed in data/hidden-events.json (wrong location, not offered in Woodinville, ...).
   try {
     const hid = JSON.parse(await readFile('data/hidden-events.json', 'utf8'));

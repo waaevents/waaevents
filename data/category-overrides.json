@@ -1,0 +1,10 @@
+{
+  "_note": "Re-file events whose source put them in the wrong tab. title/location are case-insensitive regexes; both must match when both are given.",
+  "rules": [
+    {
+      "title": "heather.?s hats",
+      "category": "art",
+      "reason": "Heather's Hats at Pie Wine Bar is an art/craft event, not music."
+    }
+  ]
+}
