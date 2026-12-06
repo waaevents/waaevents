@@ -65,6 +65,14 @@ const EXTRA_FEEDS = [
     requireLocationContains: 'woodinville',
   },
   {
+    name: 'WIT Cellars (Woodinville)',
+    // The site's own "Export .ics file" link for the Woodinville venue page
+    // (https://witcellars.com/venue/wit-cellars-woodinville/). Venue-only feed, so no location filter needed.
+    url: 'https://witcellars.com/venue/wit-cellars-woodinville/?ical=1',
+    altUrls: ['https://witcellars.com/?ical=1&eventDisplay=list'],
+    requireLocationContains: 'woodinville',
+  },
+  {
     name: 'Evergreen Family Wines',
     // Verified against the site's own "Export .ics file" link on
     // https://evergreenfamilywines.com/events . The feed covers Woodinville,

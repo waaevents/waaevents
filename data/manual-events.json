@@ -2299,5 +2299,93 @@
     "description": "A cozy, creative afternoon making a holiday wreath. Tickets on Tock. Start time not published online.",
     "addedBy": "manual",
     "addedOn": "2026-11-18"
+  },
+  {
+    "title": "Live Music with Steve Olson in Woodinville",
+    "category": "music",
+    "start": "2026-12-06T01:00:00.000Z",
+    "end": "2026-12-06T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-at-wit-in-woodinville/",
+    "description": "Live music, WIT wine and holiday cheer. Reservations highly recommended: 425-218-0915.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Live Music with Howard Mack in Woodinville",
+    "category": "music",
+    "start": "2026-12-13T01:00:00.000Z",
+    "end": "2026-12-13T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-with-howard-mack-in-woodinville/",
+    "description": "Live music with Howard Mack. Sip, relax and enjoy some holiday cheer.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Santa is back at WIT Cellars in Woodinville",
+    "category": "community",
+    "start": "2026-12-13T20:00:00.000Z",
+    "end": "2026-12-14T01:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/santa-is-back-at-wit-cellars-in-woodinville/",
+    "description": "Festive photos with Santa, holiday cheer and WIT wines. Kids, pups and everyone welcome.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Live Music with Howard Mack",
+    "category": "music",
+    "start": "2026-12-20T01:00:00.000Z",
+    "end": "2026-12-20T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-with-howard-mack/",
+    "description": "Celebrate the season with live music from Howard Mack.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "New Year’s Eve Live Music with Howard Mack in Woodinville",
+    "category": "music",
+    "start": "2027-01-01T01:00:00.000Z",
+    "end": "2027-01-01T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/new-years-eve-live-music-with-howard-mack-in-woodinville/",
+    "description": "Celebrate New Year's Eve with live music from Howard Mack.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Live Music with Howard Mack in Woodinville",
+    "category": "music",
+    "start": "2027-01-10T01:00:00.000Z",
+    "end": "2027-01-10T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-with-howard-mack-in-woodinville-2/",
+    "description": "Kick off the new year with live music from Howard Mack.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Live Music in Woodinville with Jeannie Rak",
+    "category": "music",
+    "start": "2027-01-17T01:00:00.000Z",
+    "end": "2027-01-17T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-in-woodinville-with-jeannie-rak/",
+    "description": "Live music with Jeannie Rak. Reservations highly recommended.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
+  },
+  {
+    "title": "Live Music with Howard Mack in Woodinville",
+    "category": "music",
+    "start": "2027-01-24T01:00:00.000Z",
+    "end": "2027-01-24T04:00:00.000Z",
+    "location": "WIT Cellars – Woodinville, 19501 144th Ave NE Suite A400, Woodinville, WA 98072",
+    "url": "https://witcellars.com/event/live-music-with-howard-mack-in-woodinville-3/",
+    "description": "Spend your Saturday evening with live music from Howard Mack.",
+    "addedBy": "manual",
+    "addedOn": "2026-12-05"
   }
 ]
